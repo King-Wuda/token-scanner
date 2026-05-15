@@ -1,0 +1,23 @@
+protocol_id,name,chain,token_address,ticker,auditors,audit_dates,audit_report_urls,tge_date,sector,chain_class,launch_funding_usd,vc_backed,status,verification_status,notes
+uniswap,Uniswap,ethereum,0x1f9840a85d5af5bf1d1762f925bdaddc4201f984,UNI,Trail of Bits,,,2020-09-16,DEX,L1,,true,live,needs_verification,UNI was retroactively distributed; protocol audits predate token
+aave,Aave,ethereum,0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9,AAVE,Trail of Bits;OpenZeppelin;Certora,,,2020-10-02,Lending,L1,,true,live,needs_verification,V2 launched late 2020; multiple audits
+compound,Compound,ethereum,0xc00e94cb662c3520282e6f5717214004a7f26888,COMP,Trail of Bits;OpenZeppelin,,,2020-06-15,Lending,L1,,true,live,needs_verification,
+makerdao,MakerDAO,ethereum,0x9f8f72aa9304c8b593d555f12ef6589cc3a579a2,MKR,Trail of Bits,,,2017-11-25,CDP,L1,,true,live,needs_verification,MKR predates many modern audit norms; check pre-MCD audit
+curve,Curve,ethereum,0xd533a949740bb3306d119cc777fa900ba034cd52,CRV,Trail of Bits;Quantstamp,,,2020-08-13,DEX,L1,,true,live,needs_verification,
+yearn,Yearn,ethereum,0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e,YFI,Trail of Bits,,,2020-07-17,Yield,L1,,false,live,needs_verification,No premine; fair launch
+balancer,Balancer,ethereum,0xba100000625a3754423978a60c9317c58a424e3d,BAL,Trail of Bits,,,2020-06-23,DEX,L1,,true,live,needs_verification,
+1inch,1inch,ethereum,0x111111111117dc0aa78b770fa6a738034120c302,1INCH,Trail of Bits,,,2020-12-25,DEX-Aggregator,L1,,true,live,needs_verification,
+sushiswap,SushiSwap,ethereum,0x6b3595068778dd592e39a122f4f5a5cf09c90fe2,SUSHI,PeckShield;Quantstamp,,,2020-08-28,DEX,L1,,false,live,needs_verification,
+pancakeswap,PancakeSwap,bsc,0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82,CAKE,PeckShield;Certik,,,2020-09-20,DEX,altL1,,false,live,needs_verification,
+the-graph,The Graph,ethereum,,GRT,OpenZeppelin;Trail of Bits,,,2020-12-17,Infra,L1,,true,live,needs_verification,Confirm token address
+optimism,Optimism,optimism,0x4200000000000000000000000000000000000042,OP,Trail of Bits;OpenZeppelin;Sherlock,,,2022-05-31,L2,L2,,true,live,needs_verification,
+arbitrum,Arbitrum,arbitrum,0x912ce59144191c1204e64559fe8253a0e49e6548,ARB,Trail of Bits;OpenZeppelin,,,2023-03-23,L2,L2,,true,live,needs_verification,Verify exact auditor set
+lido,Lido,ethereum,0x5a98fcbea516cf06857215779fd812ca3bef1b32,LDO,Spearbit;MixBytes;StateMind,,,2020-12-17,LST,L1,,true,live,needs_verification,
+ens,ENS,ethereum,0xc18360217d8f7ab5e7c516566761ea12ce7f9d72,ENS,ConsenSys Diligence;Spearbit,,,2021-11-09,Identity,L1,,false,live,needs_verification,Confirm Spearbit pre-TGE
+ethena,Ethena,ethereum,0x57e114b691db790c35207b2e685d4a43181e6061,ENA,Spearbit;Pashov Audit Group;Sherlock;Quantstamp,,,2024-04-02,Stablecoin,L1,,true,live,needs_verification,Multi-auditor; verify each
+pendle,Pendle,ethereum,0x808507121b80c02388fad14726482e061b8da827,PENDLE,Ackee;Code4rena;WatchPug,,,2021-04-29,Yield,L1,,true,live,needs_verification,
+layerzero,LayerZero,ethereum,0x6985884c4392d348587b19cb9eaaf157f13271cd,ZRO,Trail of Bits;Spearbit;Sherlock,,,2024-06-20,Infra,L1,,true,live,needs_verification,Multi-firm; verify pre-TGE list
+frax,Frax,ethereum,0x853d955acef822db058eb8505911ed77f175b99e,FXS,Trail of Bits,,,2020-12-21,Stablecoin,L1,,true,live,needs_verification,FXS ticker; FRAX is the stablecoin
+dydx,dYdX,ethereum,0x92d6c1e31e14520e676a687f0a93788b716beff5,DYDX,OpenZeppelin;PeckShield,,,2021-09-08,Perps,L1,,true,live,needs_verification,V3 token; verify launch date
+ajna,Ajna,ethereum,0x9a96ec9b57fb64fbc60b423d1f4da7691bd35079,AJNA,Trust Security;Code4rena,,,2023-09-13,Lending,L1,,true,live,needs_verification,Verify token address
+zerox,0x Protocol,ethereum,0xe41d2489571d322189246dafa5ebde1f4699f498,ZRX,Trail of Bits;ConsenSys Diligence,,,2017-08-15,DEX-Infra,L1,,true,live,needs_verification,Very early; audit norms different

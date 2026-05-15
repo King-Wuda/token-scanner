@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+data/cache.sqlite
+data/prices/*.parquet
+output/*.parquet
+output/*.csv
+output/*.html
+.DS_Store

@@ -1,0 +1,449 @@
+firm,protocol,date,url,stem,launch_date,match_source,token_id,token_link,token_source
+Cantina,AfiUSD,2025-07-01,https://cantina.xyz/portfolio/49c4ad16-2ab3-49f0-bcee-356ebf628020,AfiUSD,,unmatched,,,unknown
+Cantina,Bitcorn OFT,2025-07-01,https://cantina.xyz/portfolio/1a3ab3aa-1e77-4660-b105-88ddc53e6273,Bitcorn OFT,,unmatched,bitcorn-3,https://www.coingecko.com/en/coins/bitcorn-3,cg-ambig
+Cantina,Centrifuge v3,2025-07-01,https://cantina.xyz/portfolio/5feee047-ded1-4e15-b3a8-0e05afa62ddb,Centrifuge v3,,unmatched,centrifuge-2,https://www.coingecko.com/en/coins/centrifuge-2,cg-exact
+Cantina,Ceres Farm Contracts,2025-07-01,https://cantina.xyz/portfolio/7074be22-4184-4167-8bdd-1d17a9ddc277,Ceres Farm Contracts,,unmatched,,https://dexscreener.com/xrpl/4641524D00000000000000000000000000000000.rPrAEfVATUNDTJm9CUa8tYeD7oJrVdEGhU_XRP,dexscreener
+Cantina,Grove ALM Controller,2025-07-01,https://cantina.xyz/portfolio/ded4cf4d-3b73-4d95-867b-f3c9d6854ba8,Grove ALM Controller,,unmatched,,https://dexscreener.com/bsc/0xe9276911409E427A305b7bCD2F204AFd71026aF8,dexscreener
+Cantina,Hyperware DAO,2025-07-01,https://cantina.xyz/portfolio/01f172b1-5271-461b-8d59-1cc36fc06963,Hyperware DAO,,unmatched,hyperware,https://www.coingecko.com/en/coins/hyperware,cg-exact
+Cantina,Lockstake,2025-07-01,https://cantina.xyz/portfolio/8ffe50ae-0723-4c8e-b6da-d445e7245502,Lockstake,,unmatched,,,unknown
+Cantina,Puffer Preconf & Puffer Institutional,2025-07-01,https://cantina.xyz/portfolio/ef68be82-674b-4138-8bc3-f8497c0d31c6,Puffer Preconf & Puffer Institutional,,unmatched,puffer-finance,https://www.coingecko.com/en/coins/puffer-finance,cg-ambig
+Cantina,Sonic Airdrop Contracts,2025-07-01,https://cantina.xyz/portfolio/80b2fc65-3c2e-4ae7-8e48-6383fa936e6d,Sonic Airdrop Contracts,,unmatched,sonic-3,https://www.coingecko.com/en/coins/sonic-3,defillama
+Cantina,Sorella Angstrom,2025-07-01,https://cantina.xyz/portfolio/39f1c6a9-dbd5-4322-b6a3-84b794b97cb8,Sorella Angstrom,,unmatched,,,unknown
+Cantina,Spark ALM Controller,2025-07-01,https://cantina.xyz/portfolio/95632465-f6a2-43c2-8729-d26a718e6b9a,Spark ALM Controller,,unmatched,spark-2,https://www.coingecko.com/en/coins/spark-2,cg-ambig
+Cantina,infiniFi Pendle SY,2025-07-01,https://cantina.xyz/portfolio/20adfb8c-2f42-4c24-a4fc-c64ecaf7ac25,infiniFi Pendle SY,,unmatched,,https://dexscreener.com/solana/3qi2X7fhLdHJth5pcewL7jRit2xgJ7pRw8dGrJFZSWA1,dexscreener
+Cantina,stUSDS,2025-07-01,https://cantina.xyz/portfolio/66addc07-d452-474e-8f5c-bb054786fb3b,stUSDS,,unmatched,,https://dexscreener.com/ethereum/0x2C7C98A3b1582D83c43987202aEFf638312478aE,dexscreener
+Cantina,Aztec Soulbound,2025-08-01,https://cantina.xyz/portfolio/57eaf415-fb41-47f3-b505-9885c6352f3f,Aztec Soulbound,,unmatched,aztec,https://www.coingecko.com/en/coins/aztec,cg-ambig
+Cantina,Base Flywheel,2025-08-01,https://cantina.xyz/portfolio/16309ff0-1ca7-4608-a545-15fe4a23ed1d,Base Flywheel,,unmatched,base,https://www.coingecko.com/en/coins/base,cg-ambig
+Cantina,Byzantine,2025-08-01,https://cantina.xyz/portfolio/ad2e1dfe-4ff7-4bcb-891d-243efd67f19f,Byzantine,,unmatched,,,unknown
+Cantina,Euler Swap,2025-08-01,https://cantina.xyz/portfolio/4d5eb288-58fa-40b8-8fa1-d75fd699ae46,Euler Swap,2024-08-26,alias,euler,https://www.coingecko.com/en/coins/euler,cg-exact
+Cantina,Foresight Contracts,2025-08-01,https://cantina.xyz/portfolio/42a58a50-ba1b-4c5e-9c84-eb2bd9bf48a7,Foresight Contracts,,unmatched,,https://dexscreener.com/base/0xae308077cee6e68e01791266fe933e5ac7b99307dd2b5238b2a3180fcea53c56,dexscreener
+Cantina,Grove Gov & Xchain Helpers,2025-08-01,https://cantina.xyz/portfolio/0d005ddb-8cfb-475d-a9c0-555e589d61d7,Grove Gov & Xchain Helpers,,unmatched,,,unknown
+Cantina,Impossible Cloud Network,2025-08-01,https://cantina.xyz/portfolio/254216a6-420e-459b-a746-464d1fa2c986,Impossible Cloud Network,,unmatched,,https://dexscreener.com/ethereum/0x1279DbDCedcb38f8aB21cAC4b83051a814E2D748,dexscreener
+Cantina,Kintsu,2025-08-01,https://cantina.xyz/portfolio/04916c2e-2f69-4b46-8f03-8e00a86165a7,Kintsu,2025-11-24,alias,,https://dexscreener.com/hyperevm/0xb25e6AbcF24cB05A220BF7f7422396ec2488Bad2,dexscreener
+Cantina,LytPool,2025-08-01,https://cantina.xyz/portfolio/967eeb2b-b6f6-4b17-b819-9bfb450876ca,LytPool,,unmatched,,,unknown
+Cantina,Multiliquid,2025-08-01,https://cantina.xyz/portfolio/de0e4ef0-6817-40b5-9c4f-1fc9f6cc9249,Multiliquid,,unmatched,,,unknown
+Cantina,Sky Spark ALM Controller,2025-08-01,https://cantina.xyz/portfolio/288f500d-3cd1-43af-9690-7690273f3e80,Sky Spark ALM Controller,,unmatched,sky,https://www.coingecko.com/en/coins/sky,cg-ambig
+Cantina,Stryke,2025-08-01,https://cantina.xyz/portfolio/dbf6e640-3450-4cf9-80c8-afdae99d6ea8,Stryke,,unmatched,stryke,https://www.coingecko.com/en/coins/stryke,cg-exact
+Cantina,infiniFi PR 187,2025-08-01,https://cantina.xyz/portfolio/7c5ef910-f0e8-4b2e-844d-5595623dce11,infiniFi PR 187,,unmatched,,,unknown
+Cantina,Aztec: Barretenberg Proof System,2025-09-01,https://cantina.xyz/portfolio/e7c7e651-d2b0-448c-9ef7-24bcd3d63892,Aztec,,unmatched,aztec,https://www.coingecko.com/en/coins/aztec,cg-ambig
+Cantina,Coinbase Flywheel,2025-09-01,https://cantina.xyz/portfolio/9bd16b85-57fc-4acf-849b-a54b8850cd91,Coinbase Flywheel,,unmatched,,,unknown
+Cantina,Eco: Permit3 PR 28 & PR 37,2025-09-01,https://cantina.xyz/portfolio/b7028f2d-f92c-4ba6-afe8-1dd87e88bcb4,Eco,,unmatched,fantom-eco-2,https://www.coingecko.com/en/coins/fantom-eco-2,cg-ambig
+Cantina,Kintsu: Monad Contracts Core,2025-09-01,https://cantina.xyz/portfolio/64a13fad-8b9f-4453-aa23-de92ba8621a4,Kintsu,2025-11-24,alias,,https://dexscreener.com/hyperevm/0xb25e6AbcF24cB05A220BF7f7422396ec2488Bad2,dexscreener
+Cantina,Lockstake: Sky Max Price Oracle,2025-09-01,https://cantina.xyz/portfolio/35ee06af-bd53-4a6a-98f3-787a034ef6d7,Lockstake,,unmatched,,,unknown
+Cantina,MegaETH: salt,2025-09-01,https://cantina.xyz/portfolio/ae2c1943-6120-450e-922e-a1e4de600768,MegaETH,,unmatched,megaeth,https://www.coingecko.com/en/coins/megaeth,cg-exact
+Cantina,Panoptic: MultiToken Merkle Distributor,2025-09-01,https://cantina.xyz/portfolio/e3bd3b17-f13a-4b0d-b929-19bf3266c9ce,Panoptic,2024-12-20,prefix,,,unknown
+Cantina,Revert: Lending Protocol,2025-09-01,https://cantina.xyz/portfolio/cfb5a6a0-0061-4f14-ab5a-195ed6b7816d,Revert,,unmatched,,,unknown
+Cantina,Silo Finance: Dynamic Kink Model,2025-09-01,https://cantina.xyz/portfolio/01da8f41-fa9f-4239-95f5-52d05cd34b8c,Silo Finance,,unmatched,silo-finance-2,https://www.coingecko.com/en/coins/silo-finance-2,cg-exact
+Cantina,Solo Labs: AEGIS DFM,2025-09-01,https://cantina.xyz/portfolio/e15f0c14-288f-4dc2-b1cc-ddfa35d2f609,Solo Labs,,unmatched,solomon,https://www.coingecko.com/en/coins/solomon,cg-ambig
+Cantina,WalletConnect Contracts,2025-09-01,https://cantina.xyz/portfolio/09371d95-209c-4640-b6e1-8273ed489dca,WalletConnect Contracts,,unmatched,,https://dexscreener.com/ethereum/0xACA2B308B46B6Fdf9A85BF1ECe7D5B19c98EaA6c,dexscreener
+Cantina,XSY: UTYAsyncVault,2025-09-01,https://cantina.xyz/portfolio/87d2bbe5-f6fa-4f69-ab34-f08395ccb63b,XSY,2025-09-16,exact,unity-2,https://www.coingecko.com/en/coins/unity-2,defillama
+Cantina,Zora: Coinbase Creator Coin,2025-09-01,https://cantina.xyz/portfolio/4a4949a8-ac9f-4391-b014-84a4850e1e8d,Zora,,unmatched,zora,https://www.coingecko.com/en/coins/zora,cg-ambig
+Cantina,infiniFi PR 209,2025-09-01,https://cantina.xyz/portfolio/1631a0cb-cb52-4e89-9087-fb92e42b4bd5,infiniFi PR 209,,unmatched,,https://dexscreener.com/pulsechain/0x697D419070b4FF3C9E1c0EE42E6b70E8761C2000,dexscreener
+Cantina,Abraxas MintHub,2025-10-01,https://cantina.xyz/portfolio/be15a789-e084-4bd9-873a-01c2d824bbe1,Abraxas MintHub,,unmatched,,https://dexscreener.com/solana/FJDMbwMaDheXusPNP5F8GZUQUAdVue1uKDwjkpXHdLEF,dexscreener
+Cantina,Aragon: Katana,2025-10-01,https://cantina.xyz/portfolio/83c52210-6fff-4675-b8bf-a5e4d88d1fac,Aragon,,unmatched,aragon,https://www.coingecko.com/en/coins/aragon,defillama
+Cantina,Capricorn pAMM,2025-10-01,https://cantina.xyz/portfolio/fb079d70-4178-4a53-ac8a-88174dcff12b,Capricorn pAMM,,unmatched,capricorn-2,https://www.coingecko.com/en/coins/capricorn-2,cg-ambig
+Cantina,DSS Flappers,2025-10-01,https://cantina.xyz/portfolio/5b73b044-4a1d-41ed-9e95-ab58809b8792,DSS Flappers,,unmatched,defi-shopping-stake,https://www.coingecko.com/en/coins/defi-shopping-stake,cg-exact
+Cantina,Definitive Finance: Edge Token,2025-10-01,https://cantina.xyz/portfolio/45498141-2cf0-4c48-acc1-50bbaddb204a,Definitive Finance,,unmatched,definitive,https://www.coingecko.com/en/coins/definitive,defillama
+Cantina,Euler PR111,2025-10-01,https://cantina.xyz/portfolio/f145854a-327f-4f2c-a8bf-f61f95ae23dd,Euler PR111,,unmatched,euler,https://www.coingecko.com/en/coins/euler,cg-exact
+Cantina,Infrared: Operations & Future Vaults,2025-10-01,https://cantina.xyz/portfolio/dea3d8ab-95f0-48e1-9897-aec798bc94f1,Infrared,2025-02-13,alias,infrared-finance,https://www.coingecko.com/en/coins/infrared-finance,defillama
+Cantina,Liminal Contracts,2025-10-01,https://cantina.xyz/portfolio/ff700249-ee2f-4149-993d-93b110f3ae2e,Liminal Contracts,,unmatched,liminal-spaces,https://www.coingecko.com/en/coins/liminal-spaces,cg-exact
+Cantina,Magma: Monad Liquid Staking,2025-10-01,https://cantina.xyz/portfolio/f923f9cf-313a-40d7-a0fa-02906300c173,Magma,2025-02-13,exact,magma-finance,https://www.coingecko.com/en/coins/magma-finance,cg-exact
+Cantina,Monad: Distribution Escrow,2025-10-01,https://cantina.xyz/portfolio/749c4d66-7c6f-40d7-b94a-713e97acfedc,Monad,,unmatched,monad,https://www.coingecko.com/en/coins/monad,defillama
+Cantina,Optimism u17,2025-10-01,https://cantina.xyz/portfolio/53bcd754-afa1-4ce9-81be-d8c2f94496d6,Optimism u17,,unmatched,optimism,https://www.coingecko.com/en/coins/optimism,cg-exact
+Cantina,Sentient Labs: Merkle Staking & Treasury,2025-10-01,https://cantina.xyz/portfolio/dde97ecc-68f8-48aa-b1cc-3d38ad9693e4,Sentient Labs,,unmatched,sentient,https://www.coingecko.com/en/coins/sentient,cg-exact
+Cantina,Tadle v3 Sandbox,2025-10-01,https://cantina.xyz/portfolio/ce7893fe-e354-476f-8384-d1d24a5c3eaa,Tadle v3 Sandbox,,unmatched,,,unknown
+Cantina,WH LZ Migration,2025-10-01,https://cantina.xyz/portfolio/d65ef1bd-8c28-4d34-ab77-06a042128045,WH LZ Migration,,unmatched,,,unknown
+Cantina,infiniFi PR 228,2025-10-01,https://cantina.xyz/portfolio/e6a0c02c-b177-4c51-8483-8fe34f27b6a6,infiniFi PR 228,,unmatched,,,unknown
+Cantina,infiniFi PR 233,2025-10-01,https://cantina.xyz/portfolio/9d70cee6-2412-4f2a-80aa-c013bd11c036,infiniFi PR 233,,unmatched,,https://dexscreener.com/pulsechain/0xFB2f9Fc252913619C2e89Ee82D516E5233E9EDcC,dexscreener
+Cantina,Alto Money v1,2025-11-01,https://cantina.xyz/portfolio/599fb4a7-3bc3-4c0b-84c3-90ae115a4d24,Alto Money v1,,unmatched,,https://dexscreener.com/bsc/0x56CA2f2e1CCA2e57B3A4FC522aE8F69Fb003Ed87,dexscreener
+Cantina,Concrete Finance: Earn v2 Core,2025-11-01,https://cantina.xyz/portfolio/a2f10547-e4df-4281-a733-df5200da0be5,Concrete Finance,,unmatched,,,unknown
+Cantina,Eco PR 347,2025-11-01,https://cantina.xyz/portfolio/d17e7cf6-d4ea-491d-9f24-9a370110c880,Eco PR 347,,unmatched,fantom-eco-2,https://www.coingecko.com/en/coins/fantom-eco-2,cg-ambig
+Cantina,Euler Rescue Strategy,2025-11-01,https://cantina.xyz/portfolio/e77dbffc-abd5-46d6-9367-48fec99e0ab2,Euler Rescue Strategy,,unmatched,euler,https://www.coingecko.com/en/coins/euler,cg-exact
+Cantina,Fastlane: LST Protocol,2025-11-01,https://cantina.xyz/portfolio/a7106cff-0d45-4610-b137-ed6aa56d7058,Fastlane,,unmatched,,https://dexscreener.com/base/0x4971a357efee1ce4fa3de8a1ddc3774614f63439a4bae163cba5c4c9274ac47d,dexscreener
+Cantina,Fluent: base & rwasm,2025-11-01,https://cantina.xyz/portfolio/8ca11230-5592-46d2-80ea-60316c4bb45e,Fluent,,unmatched,fluent-network,https://www.coingecko.com/en/coins/fluent-network,cg-exact
+Cantina,MegaETH: MegaSaleRefund,2025-11-01,https://cantina.xyz/portfolio/250f0fa5-f920-4815-a0f1-20a1a1f8ec52,MegaETH,,unmatched,megaeth,https://www.coingecko.com/en/coins/megaeth,cg-exact
+Cantina,Morpho Vault v2 & Blue IRM,2025-11-01,https://cantina.xyz/portfolio/441ca6b5-6cd9-42b6-991f-58c57b773559,Morpho Vault v2 & Blue IRM,,unmatched,morpho,https://www.coingecko.com/en/coins/morpho,cg-ambig
+Cantina,Multiliquid V2,2025-11-01,https://cantina.xyz/portfolio/92ee7667-c017-46fa-8882-416862c1365b,Multiliquid V2,,unmatched,,,unknown
+Cantina,Multiliquid: Solana Swap,2025-11-01,https://cantina.xyz/portfolio/63d6ef1f-0177-4bc7-85db-6619951fee43,Multiliquid,,unmatched,,,unknown
+Cantina,Ondo Finance,2025-11-01,https://cantina.xyz/portfolio/c75dbb8b-225e-469a-b2d4-82673414cacf,Ondo Finance,,unmatched,ondo-finance,https://www.coingecko.com/en/coins/ondo-finance,cg-ambig
+Cantina,Ondo: GM Solana,2025-11-01,https://cantina.xyz/portfolio/c87e6cc2-6fa2-430b-bd7e-44f8505e50c7,Ondo,,unmatched,ondo-finance,https://www.coingecko.com/en/coins/ondo-finance,cg-ambig
+Cantina,Optimism PBC U18,2025-11-01,https://cantina.xyz/portfolio/a3951992-e67f-4492-ab04-71910e6c9d08,Optimism PBC U18,,unmatched,optimism,https://www.coingecko.com/en/coins/optimism,cg-exact
+Cantina,Polystream Vault,2025-11-01,https://cantina.xyz/portfolio/a8c6f5cc-46ac-4c1f-a56d-3bf7938ed8fb,Polystream Vault,,unmatched,,https://dexscreener.com/solana/Mr8yroJ1BPeWvupdh76yAsuJGJsSZSRUDXGypS4nsET,dexscreener
+Cantina,Steakhouse: Leveraged Lending ERC4626,2025-11-01,https://cantina.xyz/portfolio/72386eb5-5b22-4f7f-b2c0-f0556904d95d,Steakhouse,2025-05-20,prefix,,https://dexscreener.com/cronos/0x0A7A29A0dF6F2442e6270dc63DbA4dB8242fB616,dexscreener
+Cantina,Tea.xyz: Tea Token,2025-11-01,https://cantina.xyz/portfolio/6260e88d-659c-480b-b044-ccbd67823709,Tea.xyz,,unmatched,,,unknown
+Cantina,Yield.xyz Pentest,2025-11-01,https://cantina.xyz/portfolio/dfcdd2bf-738e-4873-b6bc-9b3181785803,Yield.xyz Pentest,,unmatched,,,unknown
+Cantina,infiniFi PR 224,2025-11-01,https://cantina.xyz/portfolio/2a2026d0-0cea-4406-baac-0e1ee0ac1f66,infiniFi PR 224,,unmatched,,,unknown
+Cantina,Base Bridge Referral Fees,2025-12-01,https://cantina.xyz/portfolio/962c9882-52f6-48df-8542-f3d0e976e26f,Base Bridge Referral Fees,,unmatched,base,https://www.coingecko.com/en/coins/base,cg-ambig
+Cantina,Byzantine Finance: Atlas.sol,2025-12-01,https://cantina.xyz/portfolio/15622f1f-a685-470c-8e00-65cb32aee15b,Byzantine Finance,,unmatched,,,unknown
+Cantina,Ondo Finance,2025-12-01,https://cantina.xyz/portfolio/830db1ad-f012-4a34-9858-74b0fc41d61a,Ondo Finance,,unmatched,ondo-finance,https://www.coingecko.com/en/coins/ondo-finance,cg-ambig
+Cantina,Aztec: Hatch,2026-01-01,https://cantina.xyz/portfolio/25bf31ce-e541-4afb-a8e3-8f35f54b4070,Aztec,,unmatched,aztec,https://www.coingecko.com/en/coins/aztec,cg-ambig
+Cantina,Crown: BRL,2026-01-01,https://cantina.xyz/portfolio/989019f8-3558-4dd5-96a3-e63a5d008a8d,Crown,,unmatched,crown-by-third-time-games,https://www.coingecko.com/en/coins/crown-by-third-time-games,cg-ambig
+Cantina,Eco PR 354,2026-01-01,https://cantina.xyz/portfolio/e0efda63-8201-4e4c-85ad-a59ec7941980,Eco PR 354,,unmatched,fantom-eco-2,https://www.coingecko.com/en/coins/fantom-eco-2,cg-ambig
+Cantina,Fastlane: LST Protocol 2,2026-01-01,https://cantina.xyz/portfolio/160972ee-353d-4d2d-867e-8c5d5e5074c5,Fastlane,,unmatched,,https://dexscreener.com/base/0x4971a357efee1ce4fa3de8a1ddc3774614f63439a4bae163cba5c4c9274ac47d,dexscreener
+Cantina,Kinetiq: kntq,2026-01-01,https://cantina.xyz/portfolio/6d49799e-fca6-444a-9e5c-5a60d99a2ae2,Kinetiq,2025-07-17,prefix,kinetiq,https://www.coingecko.com/en/coins/kinetiq,cg-exact
+Cantina,Lista DAO: Moolah,2026-01-01,https://cantina.xyz/portfolio/951d175e-edf0-45c1-85f2-59b83fba8a2e,Lista DAO,,unmatched,lista,https://www.coingecko.com/en/coins/lista,cg-exact
+Cantina,Multiliquid: TreasuryDelegate,2026-01-01,https://cantina.xyz/portfolio/1de176c6-a27e-46ee-bd9d-5d76d961cc71,Multiliquid,,unmatched,,,unknown
+Cantina,Numo,2026-01-01,https://cantina.xyz/portfolio/97e80133-5adf-4e25-9ba7-272234d9ed69,Numo,,unmatched,,https://dexscreener.com/solana/2ur2GZKShAp8xJ33QSs7C5ZUTD9mRjVrgwoHR2Q7T1Sv,dexscreener
+Cantina,Ondo PR 520,2026-01-01,https://cantina.xyz/portfolio/01a610fd-6038-49da-92ad-97e8afc7eee6,Ondo PR 520,,unmatched,ondo-finance,https://www.coingecko.com/en/coins/ondo-finance,cg-ambig
+Cantina,OpenVM v1.5.0,2026-01-01,https://cantina.xyz/portfolio/11eee3de-aa50-41bb-b1df-46de0814fa06,OpenVM v1.5.0,,unmatched,,,unknown
+Cantina,PRXVT: Staking,2026-01-01,https://cantina.xyz/portfolio/7c8b1bac-bc71-46cb-8711-05f7666ecf47,PRXVT,,unmatched,prxvt-by-virtuals,https://www.coingecko.com/en/coins/prxvt-by-virtuals,cg-exact
+Cantina,Plether,2026-01-01,https://cantina.xyz/portfolio/f69a1fe4-bbc0-4754-bab8-c1e137f11e3f,Plether,,unmatched,,,unknown
+Cantina,Solomon Labs,2026-01-01,https://cantina.xyz/portfolio/52ab8842-25b0-4434-8de0-8c5654ce1735,Solomon Labs,,unmatched,solomon,https://www.coingecko.com/en/coins/solomon,cg-exact
+Cantina,Turtle Club Protocol,2026-01-01,https://cantina.xyz/portfolio/b6f4bbfb-c703-44dd-981e-31994f86c475,Turtle Club Protocol,,unmatched,turtle-2,https://www.coingecko.com/en/coins/turtle-2,cg-ambig
+Cantina,Yield.xyz: Allocatorvaultv3,2026-01-01,https://cantina.xyz/portfolio/23cf9f2f-5430-4007-9594-3b70ca4b471b,Yield.xyz,,unmatched,,,unknown
+Cantina,Clove,2026-02-01,https://cantina.xyz/portfolio/da0684f2-5455-4212-b2ba-52a977e65c87,Clove,,unmatched,,https://dexscreener.com/cronos/0xf89E1751A2757a5c6716f3332208622A71100F44,dexscreener
+Cantina,Coinbase x402,2026-02-01,https://cantina.xyz/portfolio/a0823732-a094-404d-8364-56380cda636e,Coinbase x402,,unmatched,,https://dexscreener.com/base/0x9fdfb407dfd7d44e2b23bc06bebbc67dc6edf83933bdef0c4659ac9ff8683a96,dexscreener
+Cantina,Cow Protocol,2026-02-01,https://cantina.xyz/portfolio/3a215124-897a-4b76-b373-20160e51d4b4,Cow Protocol,,unmatched,cow-protocol,https://www.coingecko.com/en/coins/cow-protocol,cg-exact
+Cantina,Hydrogen Labs: Liquid Staking,2026-02-01,https://cantina.xyz/portfolio/97b7a988-b9b4-4487-a551-4d8e3ce308c3,Hydrogen Labs,,unmatched,,https://dexscreener.com/solana/3wxhFgvVYGStoQj3XvMArNQF66WamWcVy4EgwBJfK1bM,dexscreener
+Cantina,Hyperware fixes,2026-02-01,https://cantina.xyz/portfolio/af7ca90b-b234-4ea7-ac3e-fa761997f14d,Hyperware fixes,,unmatched,hyperware,https://www.coingecko.com/en/coins/hyperware,cg-exact
+Cantina,Lista DAO,2026-02-01,https://cantina.xyz/portfolio/4b8103a7-c893-4f01-b9df-22cab3506776,Lista DAO,,unmatched,lista,https://www.coingecko.com/en/coins/lista,cg-exact
+Cantina,RISE: RISEx Contracts,2026-02-01,https://cantina.xyz/portfolio/06b29dbd-9629-4a2a-96d3-97538a1e7721,RISE,,unmatched,everrise,https://www.coingecko.com/en/coins/everrise,cg-ambig
+Cantina,Sky PAS,2026-02-01,https://cantina.xyz/portfolio/cc1f6638-17a2-4a22-bdcb-695d933d00a8,Sky PAS,,unmatched,sky,https://www.coingecko.com/en/coins/sky,cg-ambig
+Cantina,3F: Grunt,2026-03-01,https://cantina.xyz/portfolio/a2361ff7-b6de-473e-b7af-d4700b6dbd78,3F,,unmatched,,,unknown
+Cantina,Coinshift: Chainlink Integration,2026-03-01,https://cantina.xyz/portfolio/a4e0b662-3c32-4b98-8282-f7623abb1684,Coinshift,,unmatched,,,unknown
+Cantina,Solana Foundation: Multi Delegator,2026-03-01,https://cantina.xyz/portfolio/222c7f72-fe62-48e0-b24e-cbf467276dab,Solana Foundation,,unmatched,solana,https://www.coingecko.com/en/coins/solana,defillama
+Cantina,Sprinter Credit,2026-03-01,https://cantina.xyz/portfolio/2a4c73be-7566-4d0b-af12-d94a037c4b01,Sprinter Credit,,unmatched,,https://dexscreener.com/bsc/0x6827c3AFd4801a05D1d67a5C2f6Eb133ED713Aa7,dexscreener
+Cantina,Eco Routes SVM,2026-04-01,https://cantina.xyz/portfolio/c9f7110b-c112-4568-871f-9852ffbe1251,Eco Routes SVM,,unmatched,fantom-eco-2,https://www.coingecko.com/en/coins/fantom-eco-2,cg-ambig
+Cantina,Sunrisedotdev: Settlementsale,2026-04-01,https://cantina.xyz/portfolio/3ac4f595-baf3-4c8d-8a62-fb6fac4ed4cc,Sunrisedotdev,,unmatched,,,unknown
+Cantina,Sky OFT: Cross-chain Governance Payloads,2026-05-01,https://cantina.xyz/portfolio/5900a399-ec2e-4e3c-aa9f-54b0a110b5c5,Sky OFT,,unmatched,sky,https://www.coingecko.com/en/coins/sky,cg-ambig
+Code4rena,panoptic,2025-06-01,https://github.com/code-423n4/2025-06-panoptic,panoptic,2024-12-20,prefix,,,unknown
+Code4rena,gte-clob,2025-07-01,https://github.com/code-423n4/2025-07-gte-clob,gte,,unmatched,,https://dexscreener.com/bsc/0xD3C89638536E4be97f1918d3f17cc14910d51009,dexscreener
+Code4rena,flare,2025-08-01,https://github.com/code-423n4/2025-08-flare,flare,,unmatched,flare-networks,https://www.coingecko.com/en/coins/flare-networks,defillama
+Code4rena,gte-perps,2025-08-01,https://github.com/code-423n4/2025-08-gte-perps,gte,,unmatched,,https://dexscreener.com/bsc/0xD3C89638536E4be97f1918d3f17cc14910d51009,dexscreener
+Code4rena,morpheus,2025-08-01,https://github.com/code-423n4/2025-08-morpheus,morpheus,2024-05-01,prefix,morpheus,https://www.coingecko.com/en/coins/morpheus,cg-exact
+Code4rena,solana-foundation,2025-08-01,https://github.com/code-423n4/2025-08-solana-foundation,solana,2024-05-15,exact,solana,https://www.coingecko.com/en/coins/solana,defillama
+Code4rena,monad,2025-09-01,https://github.com/code-423n4/2025-09-monad,monad,,unmatched,monad,https://www.coingecko.com/en/coins/monad,defillama
+Code4rena,succinct,2025-09-01,https://github.com/code-423n4/2025-09-succinct,succinct,,unmatched,succinct,https://www.coingecko.com/en/coins/succinct,cg-exact
+Code4rena,covenant,2025-10-01,https://github.com/code-423n4/2025-10-covenant,covenant,2026-05-14,exact,,https://dexscreener.com/solana/4sF3sXJh4yEr3Gn58dgBFfG2Y4grUtvxLMJao9oCSRew,dexscreener
+Code4rena,hybra-finance,2025-10-01,https://github.com/code-423n4/2025-10-hybra-finance,hybra,,unmatched,,,unknown
+Code4rena,reflector,2025-10-01,https://github.com/code-423n4/2025-10-reflector,reflector,,unmatched,,https://dexscreener.com/bsc/0x27D0Ed8b4139e531245beeFCB7974c2E1CD3dBBf,dexscreener
+Code4rena,sequence,2025-10-01,https://github.com/code-423n4/2025-10-sequence,sequence,,unmatched,,https://dexscreener.com/solana/8i1tSN99qFW33nSXBKMRg121j8sQ9owfmGYi5VL2kqYi,dexscreener
+Code4rena,brix-money,2025-11-01,https://github.com/code-423n4/2025-11-brix-money,brix,,unmatched,brix-gaming,https://www.coingecko.com/en/coins/brix-gaming,cg-ambig
+Code4rena,garden,2025-11-01,https://github.com/code-423n4/2025-11-garden,garden,2024-02-01,exact,garden-2,https://www.coingecko.com/en/coins/garden-2,cg-exact
+Code4rena,megapot,2025-11-01,https://github.com/code-423n4/2025-11-megapot,megapot,,unmatched,,,unknown
+Code4rena,sequence,2025-11-01,https://github.com/code-423n4/2025-11-sequence,sequence,,unmatched,,https://dexscreener.com/solana/8i1tSN99qFW33nSXBKMRg121j8sQ9owfmGYi5VL2kqYi,dexscreener
+Code4rena,sukukfi,2025-11-01,https://github.com/code-423n4/2025-11-sukukfi,sukukfi,,unmatched,,,unknown
+Code4rena,swafe,2025-11-01,https://github.com/code-423n4/2025-11-swafe,swafe,,unmatched,,,unknown
+Code4rena,panoptic,2025-12-01,https://github.com/code-423n4/2025-12-panoptic,panoptic,2024-12-20,prefix,,,unknown
+Code4rena,rujira,2025-12-01,https://github.com/code-423n4/2025-12-rujira,rujira,,unmatched,rujira,https://www.coingecko.com/en/coins/rujira,cg-exact
+Code4rena,olas,2026-01-01,https://github.com/code-423n4/2026-01-olas,olas,,unmatched,autonolas,https://www.coingecko.com/en/coins/autonolas,cg-exact
+Code4rena,injective,2026-02-01,https://github.com/code-423n4/2026-02-injective,injective,,unmatched,injective-protocol,https://www.coingecko.com/en/coins/injective-protocol,cg-exact
+Code4rena,intuition,2026-03-01,https://github.com/code-423n4/2026-03-intuition,intuition,2024-08-31,exact,intuition,https://www.coingecko.com/en/coins/intuition,defillama
+Code4rena,k2,2026-04-01,https://github.com/code-423n4/2026-04-k2,k2,,unmatched,,,unknown
+Code4rena,monetrix,2026-04-01,https://github.com/code-423n4/2026-04-monetrix,monetrix,,unmatched,,https://dexscreener.com/solana/5fy8LoxZhW8TpWzWmm5s73B3XBr7VfmNAR2tnxLjReBN,dexscreener
+Halborn (partial),IP.World: Core V2,2025-07-07,https://www.halborn.com/audits/ipworld/core-v2-017af0,IP.World,,unmatched,,,unknown
+Halborn (partial),Snag: Airdrop V2,2025-10-10,https://www.halborn.com/audits/snag-solutions/smart-contract-assessment-df7b98,Snag,,unmatched,,,unknown
+Halborn (partial),Blueprint Finance: Glow Margin Vaults,2025-10-16,https://www.halborn.com/audits/blueprint-finance/glow-margin-vaults-790a49,Blueprint Finance,,unmatched,blueprint-2,https://www.coingecko.com/en/coins/blueprint-2,cg-exact
+Halborn (partial),LucidLabs: Lucid Contracts,2025-11-06,https://www.halborn.com/audits/lucidlabs/lucid-contracts-49109f,LucidLabs,,unmatched,,,unknown
+Halborn (partial),Billions: Token,2025-12-05,https://www.halborn.com/audits/billions/billions-token-7661d8,Billions,,unmatched,,https://dexscreener.com/ethereum/0x6c3Ee52FB35A6B4799973659B1440E91afBFE804,dexscreener
+Halborn (partial),Kickoff.fun: Protocol Contracts,2026-01-09,https://www.halborn.com/audits/kickofffun/kickoff-protocol-contracts-b5f786,Kickoff.fun,,unmatched,,,unknown
+Halborn (partial),HSuite: HBAR Suite,2026-01-20,https://www.halborn.com/audits/hsuite/hbar-suite-fd72f2,HSuite,,unmatched,hsuite,https://www.coingecko.com/en/coins/hsuite,cg-exact
+Halborn (partial),Trace Finance: BRLT EVM,2026-02-03,https://www.halborn.com/audits/trace-finance/brlt-evm-d07c9f,Trace Finance,,unmatched,,,unknown
+Halborn (partial),Xyber: Sale Solana Program,2026-02-09,https://www.halborn.com/audits/xyber/xyber-sale-solana-program-c09ec9,Xyber,,unmatched,,,unknown
+Halborn (partial),KickOff.fun: Smart Contract Assessment,2026-02-11,https://www.halborn.com/audits/kickofffun/smart-contract-assessment-b6a722,KickOff.fun,,unmatched,,,unknown
+Halborn (partial),Ern: Smart Contract Assessment,2026-02-17,https://www.halborn.com/audits/ern/smart-contract-assessment-e853f5,Ern,,unmatched,ethernity-chain,https://www.coingecko.com/en/coins/ethernity-chain,cg-ambig
+Halborn (partial),Billions: Staking Rewards,2026-03-19,https://www.halborn.com/audits/billions/staking-rewards-2c6ee6,Billions,,unmatched,,https://dexscreener.com/ethereum/0x6c3Ee52FB35A6B4799973659B1440E91afBFE804,dexscreener
+OpenZeppelin,Matter Labs Guardian Recovery,2025-05-15,https://www.openzeppelin.com/news/matter-labs-guardian-recovery-validator-audit,Matter Labs Guardian Recovery,,unmatched,,https://dexscreener.com/bsc/0xfC84B031a5221CED00b6470744aF5e5dA5710dDC,dexscreener
+OpenZeppelin,Stylus Contracts v0.2.0,2025-06-27,https://www.openzeppelin.com/news/stylus-contracts-library-v0.2.0-audit,Stylus Contracts v0.2.0,,unmatched,,https://dexscreener.com/base/0xae308077cee6e68e01791266fe933e5ac7b99307dd2b5238b2a3180fcea53c56,dexscreener
+OpenZeppelin,Across Protocol OFT,2025-07-03,https://www.openzeppelin.com/news/across-protocol-oft-integration-differential-audit,Across Protocol OFT,,unmatched,across-protocol,https://www.coingecko.com/en/coins/across-protocol,defillama
+OpenZeppelin,Periphery Changes,2025-07-03,https://www.openzeppelin.com/news/periphery-changes-audit,Periphery Changes,,unmatched,,,unknown
+OpenZeppelin,Oxorio SAMM Module,2025-07-10,https://www.openzeppelin.com/news/oxorio-samm-module-audit-1,Oxorio SAMM Module,,unmatched,,https://dexscreener.com/solana/DvfvrrbmuHXEVYJcan4RVADaTPMa1uwiGcCSEHr9gg6v,dexscreener
+OpenZeppelin,Stellar Contracts v0.3.0-rc.2,2025-07-10,https://www.openzeppelin.com/news/stellar-contracts-library-v0.3.0-rc.2-audit,Stellar Contracts v0.3.0,,unmatched,stellar,https://www.coingecko.com/en/coins/stellar,cg-exact
+OpenZeppelin,Uniswap Hooks v1.1.0 RC 1,2025-07-16,https://www.openzeppelin.com/news/openzeppelin-uniswap-hooks-v1.1.0-rc-1-audit,Uniswap Hooks v1.1.0 RC 1,,unmatched,uniswap,https://www.coingecko.com/en/coins/uniswap,cg-exact
+OpenZeppelin,Uniswap Hooks v1.1.0 RC 2,2025-07-16,https://www.openzeppelin.com/news/openzeppelin-uniswap-hooks-v1.1.0-rc-2-audit,Uniswap Hooks v1.1.0 RC 2,,unmatched,uniswap,https://www.coingecko.com/en/coins/uniswap,cg-exact
+OpenZeppelin,1inch Protocol Fee,2025-07-21,https://www.openzeppelin.com/news/1inch-protocol-fee-audit,1inch Protocol Fee,,unmatched,1inch,https://www.coingecko.com/en/coins/1inch,defillama
+OpenZeppelin,Fusion Swap for Solana,2025-07-21,https://www.openzeppelin.com/news/fusion-swap-for-solana-audit,Fusion Swap for Solana,,unmatched,fsn,https://www.coingecko.com/en/coins/fsn,cg-exact
+OpenZeppelin,CapyFi,2025-07-24,https://www.openzeppelin.com/news/capyfi-audit,CapyFi,2024-08-16,exact,,,unknown
+OpenZeppelin,Crown BRL Stablecoin,2025-07-28,https://www.openzeppelin.com/news/crown-brl-stablecoin-audit,Crown BRL Stablecoin,,unmatched,crown-by-third-time-games,https://www.coingecko.com/en/coins/crown-by-third-time-games,cg-ambig
+OpenZeppelin,f(x) v2,2025-08-04,https://www.openzeppelin.com/news/fx-v2-audit,f,,unmatched,f,https://www.coingecko.com/en/coins/f,cg-exact
+OpenZeppelin,Fiamma Bridge,2025-08-05,https://www.openzeppelin.com/news/fiamma-bridge-audit,Fiamma Bridge,,unmatched,,,unknown
+OpenZeppelin,Managed Optimistic Oracle,2025-08-26,https://www.openzeppelin.com/news/managed-optimistic-oracle-audit,Managed Optimistic Oracle,,unmatched,,https://dexscreener.com/solana/CSRJSQ5daTA9sehZAboPQYAJqbptJgzQ2e7aGduWzQ8U,dexscreener
+OpenZeppelin,USDT0 Polygon Integration,2025-08-27,https://www.openzeppelin.com/news/usdt0-polygon-integration-audit,USDT0 Polygon Integration,,unmatched,usdt0,https://www.coingecko.com/en/coins/usdt0,cg-ambig
+OpenZeppelin,Linea TGE,2025-09-03,https://www.openzeppelin.com/news/linea-tge-audit,Linea TGE,,unmatched,linea,https://www.coingecko.com/en/coins/linea,cg-ambig
+OpenZeppelin,ZEROBASE Token,2025-09-08,https://www.openzeppelin.com/news/zerobase-token-audit,ZEROBASE Token,,unmatched,zerobase,https://www.coingecko.com/en/coins/zerobase,cg-exact
+OpenZeppelin,ZKsync V29 Release,2025-09-08,https://www.openzeppelin.com/news/matterlabs-v.29-release-audit,ZKsync V29 Release,,unmatched,zksync,https://www.coingecko.com/en/coins/zksync,cg-exact
+OpenZeppelin,Interactive Sigma Proofs PoC,2025-09-24,https://www.openzeppelin.com/news/interactive-sigma-proofs-and-fiat-shamir-transformation-proof-of-concept-implementation-audit,Interactive Sigma Proofs PoC,,unmatched,,https://dexscreener.com/solana/424kbbJyt6VkSn7GeKT9Vh5yetuTR1sbeyoya2nmBJpw,dexscreener
+OpenZeppelin,Vesu V2 Differential,2025-09-30,https://www.openzeppelin.com/news/vesu-v2-differential-audit,Vesu V2 Differential,,unmatched,,https://dexscreener.com/solana/A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq,dexscreener
+OpenZeppelin,Anvil Protocol Diff,2025-10-01,https://www.openzeppelin.com/news/anvil-protocol-diff-audit,Anvil Protocol Diff,,unmatched,anvil,https://www.coingecko.com/en/coins/anvil,defillama
+OpenZeppelin,Spline,2025-10-01,https://www.openzeppelin.com/news/spline-audit,Spline,,unmatched,,,unknown
+OpenZeppelin,ADI Token,2025-10-09,https://www.openzeppelin.com/news/adi-token-audit,ADI Token,,unmatched,adi-token,https://www.coingecko.com/en/coins/adi-token,cg-ambig
+OpenZeppelin,Very Liquid Vaults,2025-10-13,https://www.openzeppelin.com/news/very-liquid-vaults-audit,Very Liquid Vaults,,unmatched,,https://dexscreener.com/solana/Hv7KcoMceKmk4AQdTRHq2XwdEMCLabGsR99RwiMdGcha,dexscreener
+OpenZeppelin,1inch Cross-Chain Swap V1.1.0,2025-10-15,https://www.openzeppelin.com/news/1inch-cross-chain-swap-v1.1.0-audit,1inch Cross,,unmatched,1inch,https://www.coingecko.com/en/coins/1inch,defillama
+OpenZeppelin,ZKsync OS,2025-10-15,https://www.openzeppelin.com/news/zksync-os-audit,ZKsync OS,,unmatched,zksync,https://www.coingecko.com/en/coins/zksync,cg-exact
+OpenZeppelin,Jovay Rollup Contracts,2025-10-16,https://www.openzeppelin.com/news/jovay-rollup-contracts-audit,Jovay Rollup Contracts,,unmatched,,https://dexscreener.com/base/0x30aad5f8aeb29c16dea99a4655f3f36cac15c3030ea46a09fe0d1c8e00bc141d,dexscreener
+OpenZeppelin,Jovay Sequencer,2025-10-16,https://www.openzeppelin.com/news/jovay-sequencer-system-contracts-audit,Jovay Sequencer,,unmatched,,,unknown
+OpenZeppelin,Jovay TEE Verifier,2025-10-16,https://www.openzeppelin.com/news/jovay-tee-verifier-audit,Jovay TEE Verifier,,unmatched,,https://dexscreener.com/solana/BkH9pkZTGYpByKXqEAvYiHpXKPnAQp5ZHCugUQR9Kr7J,dexscreener
+OpenZeppelin,Eclipse Solidity Bridge,2025-10-21,https://www.openzeppelin.com/news/eclipse-solidity-bridge-audit,Eclipse Solidity Bridge,,unmatched,eclipse-3,https://www.coingecko.com/en/coins/eclipse-3,cg-exact
+OpenZeppelin,9Lives CPMM,2025-10-24,https://www.openzeppelin.com/news/9lives-cpmm-audit,9Lives CPMM,,unmatched,,,unknown
+OpenZeppelin,tGBP,2025-10-30,https://www.openzeppelin.com/news/tgbp-audit,tGBP,,unmatched,tokenised-gbp,https://www.coingecko.com/en/coins/tokenised-gbp,cg-exact
+OpenZeppelin,Everdawn USDT0 ERC-7802,2025-11-03,https://www.openzeppelin.com/news/everdawn-usdt0-erc-7802-upgrade-audit,Everdawn USDT0 ERC,,unmatched,,,unknown
+OpenZeppelin,OneSig,2025-11-03,https://www.openzeppelin.com/news/onesig-audit,OneSig,,unmatched,,,unknown
+OpenZeppelin,OneSig Phase 2,2025-11-03,https://www.openzeppelin.com/news/onesig-audit-1,OneSig Phase 2,,unmatched,,,unknown
+OpenZeppelin,USDT0 Child Token,2025-11-03,https://www.openzeppelin.com/news/usdt0-child-token-audit,USDT0 Child Token,,unmatched,usdt0,https://www.coingecko.com/en/coins/usdt0,cg-ambig
+OpenZeppelin,USDT0 Transaction Helper,2025-11-03,https://www.openzeppelin.com/news/usdt0-transaction-helper-audit,USDT0 Transaction Helper,,unmatched,usdt0,https://www.coingecko.com/en/coins/usdt0,cg-ambig
+OpenZeppelin,XAUt0 TON OFT,2025-11-03,https://www.openzeppelin.com/news/xaut0-ton-oft-audit,XAUt0 TON OFT,,unmatched,tether-gold-tokens,https://www.coingecko.com/en/coins/tether-gold-tokens,cg-exact
+OpenZeppelin,Linea Burn Mechanism,2025-11-04,https://www.openzeppelin.com/news/linea-burn-mechanism-audit,Linea Burn Mechanism,,unmatched,linea,https://www.coingecko.com/en/coins/linea,cg-ambig
+OpenZeppelin,BARD Token,2025-11-10,https://www.openzeppelin.com/news/bard-token-audit,BARD Token,,unmatched,lombard-protocol,https://www.coingecko.com/en/coins/lombard-protocol,cg-exact
+OpenZeppelin,BridgeV2,2025-11-10,https://www.openzeppelin.com/news/bridgev2-audit,BridgeV2,,unmatched,,,unknown
+OpenZeppelin,Katana Integration,2025-11-10,https://www.openzeppelin.com/news/katana-integration-audit,Katana Integration,,unmatched,katana-network-token,https://www.coingecko.com/en/coins/katana-network-token,cg-exact
+OpenZeppelin,Lombard,2025-11-10,https://www.openzeppelin.com/news/lombard-audit,Lombard,2024-09-04,prefix,lombard-protocol,https://www.coingecko.com/en/coins/lombard-protocol,cg-exact
+OpenZeppelin,Lombard GMP Contracts,2025-11-10,https://www.openzeppelin.com/news/lombard-gmp-contracts-audit,Lombard GMP Contracts,,unmatched,lombard-protocol,https://www.coingecko.com/en/coins/lombard-protocol,cg-exact
+OpenZeppelin,Lombard Incremental Sui,2025-11-10,https://www.openzeppelin.com/news/lombard-incremental-sui-and-blacklist-audit,Lombard Incremental Sui,,unmatched,lombard-protocol,https://www.coingecko.com/en/coins/lombard-protocol,cg-exact
+OpenZeppelin,Lombard Solana Integration,2025-11-10,https://www.openzeppelin.com/news/lombard-solana-integration-audit,Lombard Solana Integration,,unmatched,lombard-protocol,https://www.coingecko.com/en/coins/lombard-protocol,cg-exact
+OpenZeppelin,Starknet Integration,2025-11-10,https://www.openzeppelin.com/news/starknet-integration-audit,Starknet Integration,,unmatched,starknet,https://www.coingecko.com/en/coins/starknet,cg-exact
+OpenZeppelin,Zisk Binary and Main Review,2025-11-19,https://www.openzeppelin.com/news/zisk-binary-and-main-review,Zisk Binary and Main Review,,unmatched,,https://dexscreener.com/solana/Hbi14thnGfHncVpbdbKMzPgGg2UX5o8WWP2NYrSiaLTR,dexscreener
+OpenZeppelin,Zaiffer Token,2025-11-27,https://www.openzeppelin.com/news/zaiffer-token-audit,Zaiffer Token,,unmatched,,https://dexscreener.com/bsc/0x05616b7B6Da03Fb4c773B76663816b360ccAEdE4,dexscreener
+OpenZeppelin,Sponsored CCTP from Solana,2025-12-12,https://www.openzeppelin.com/news/sponsored-cctp-deposits-from-solana-audit,Sponsored CCTP from Solana,,unmatched,,https://dexscreener.com/base/0x1131DB5977242a03eBeaD1aCD18F80A9A29e5922,dexscreener
+OpenZeppelin,Uniswap Calibur,2025-12-12,https://www.openzeppelin.com/news/uniswap-calibur-audit,Uniswap Calibur,,unmatched,uniswap,https://www.coingecko.com/en/coins/uniswap,cg-exact
+OpenZeppelin,Uniswap ERC20ETH,2025-12-15,https://www.openzeppelin.com/news/uniswap-erc20eth-audit,Uniswap ERC20ETH,,unmatched,uniswap,https://www.coingecko.com/en/coins/uniswap,cg-exact
+OpenZeppelin,The Compact,2025-12-31,https://www.openzeppelin.com/news/the-compact-audit,The Compact,,unmatched,thena,https://www.coingecko.com/en/coins/thena,cg-ambig
+OpenZeppelin,Uniswap The Compact Emissary,2025-12-31,https://www.openzeppelin.com/news/uniswap-labs-the-compact-emissary-audit,Uniswap The Compact Emissary,,unmatched,uniswap,https://www.coingecko.com/en/coins/uniswap,cg-exact
+OpenZeppelin,Uniswap The Compact Tribunal,2025-12-31,https://www.openzeppelin.com/news/uniswap-labs-the-compact-tribunal-audit,Uniswap The Compact Tribunal,,unmatched,uniswap,https://www.coingecko.com/en/coins/uniswap,cg-exact
+OpenZeppelin,GnoSwap,2026-01-09,https://www.openzeppelin.com/news/gnoswap-audit,GnoSwap,,unmatched,,,unknown
+OpenZeppelin,GnoSwap Extended,2026-01-09,https://www.openzeppelin.com/news/gnoswap-extended-audit,GnoSwap Extended,,unmatched,,https://dexscreener.com/solana/EMyJ62GdJS1mv4HrUu7jkbwXqEsaZFTpecVjdfqjE8h3,dexscreener
+OpenZeppelin,Uniswap UNIfication Fees,2026-01-26,https://www.openzeppelin.com/news/uniswap-labs-phoenix-fees-audit,Uniswap UNIfication Fees,,unmatched,uniswap,https://www.coingecko.com/en/coins/uniswap,cg-exact
+OpenZeppelin,Uniswap UNIfication Fees Diff,2026-01-26,https://www.openzeppelin.com/news/uniswap-labs-unification-fees-diff-audit,Uniswap UNIfication Fees Diff,,unmatched,uniswap,https://www.coingecko.com/en/coins/uniswap,cg-exact
+OpenZeppelin,Uniswap UNIfication UNIVesting,2026-01-26,https://www.openzeppelin.com/news/uniswap-labs-unification-fees-univesting-audit,Uniswap UNIfication UNIVesting,,unmatched,uniswap,https://www.coingecko.com/en/coins/uniswap,cg-exact
+OpenZeppelin,Taiko Shasta Re-Audit,2026-01-27,https://www.openzeppelin.com/news/taiko-shasta-protocol-re-audit,Taiko Shasta Re,,unmatched,taiko,https://www.coingecko.com/en/coins/taiko,cg-ambig
+OpenZeppelin,Taiko Shasta Protocol,2026-01-29,https://www.openzeppelin.com/news/taiko-shasta-protocol-audit,Taiko Shasta Protocol,,unmatched,taiko,https://www.coingecko.com/en/coins/taiko,cg-ambig
+OpenZeppelin,Across Protocol ERC-3009,2026-02-09,https://www.openzeppelin.com/news/across-protocol-erc-3009-and-deterministic-depositids-audit,Across Protocol ERC,,unmatched,across-protocol,https://www.coingecko.com/en/coins/across-protocol,defillama
+OpenZeppelin,UMA and Across Incremental,2026-03-02,https://www.openzeppelin.com/news/uma-and-across-incremental-audit,UMA and Across Incremental,,unmatched,uma,https://www.coingecko.com/en/coins/uma,cg-ambig
+OpenZeppelin,Zama Confidential Contracts 0.3.0,2026-03-18,https://www.openzeppelin.com/news/zama-confidential-contracts-0.3.0-release-audit,Zama Confidential Contracts 0.3.0,,unmatched,zama,https://www.coingecko.com/en/coins/zama,defillama
+OpenZeppelin,Zama Confidential Fungible Token,2026-03-18,https://www.openzeppelin.com/news/zama-confidential-fungible-token-audit,Zama Confidential Fungible Token,,unmatched,zama,https://www.coingecko.com/en/coins/zama,defillama
+OpenZeppelin,Zama Confidential Vesting & Voting,2026-03-18,https://www.openzeppelin.com/news/zama-confidential-vesting-wallet-and-voting-audit,Zama Confidential Vesting & Voting,,unmatched,zama,https://www.coingecko.com/en/coins/zama,defillama
+OpenZeppelin,Sunnyside Labs PrivacyBoost,2026-04-07,https://www.openzeppelin.com/news/sunnyside-labs-privacyboost-audit,Sunnyside Labs PrivacyBoost,,unmatched,,https://dexscreener.com/bsc/0x52A499d86a824CF7cA5A5F964226066b825FDbD6,dexscreener
+OpenZeppelin,Stellar Contracts RC v0.7.0,2026-04-28,https://www.openzeppelin.com/news/stellar-contracts-rc-v0.7.0-audit,Stellar Contracts RC v0.7.0,,unmatched,stellar,https://www.coingecko.com/en/coins/stellar,cg-exact
+OpenZeppelin,Token Operations FHE Contracts,2026-05-07,https://www.openzeppelin.com/news/token-operations-fhe-contracts-audit,Token Operations FHE Contracts,,unmatched,token,https://www.coingecko.com/en/coins/token,cg-ambig
+OpenZeppelin,Yearly Allowance Contract,2026-05-08,https://www.openzeppelin.com/news/yearly-allowance-contract-audit,Yearly Allowance Contract,,unmatched,,https://dexscreener.com/pulsechain/0xcE1e9B9eaFeA6f0D97B01ea524c15b13ce5A21Bc,dexscreener
+OpenZeppelin,Hidden Syscalls on Solana,2026-05-14,https://www.openzeppelin.com/news/hidden-syscalls-on-solana,Hidden Syscalls on Solana,,unmatched,,https://dexscreener.com/solana/2rwDLQw9oFL3unRfXiDqvw5WDrCbFczLU1MNqxU1hr7c,dexscreener
+Pashov (team),Blueberry,2025-05-16,https://github.com/pashov/audits/blob/master/team/md/Blueberry-security-review_2025-05-16.md,Blueberry,2024-01-30,exact,blueberry,https://www.coingecko.com/en/coins/blueberry,defillama
+Pashov (team),Itos,2025-05-24,https://github.com/pashov/audits/blob/master/team/md/Itos-security-review_2025-05-24.md,Itos,,unmatched,,https://dexscreener.com/solana/Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp,dexscreener
+Pashov (team),DefiApp,2025-05-31,https://github.com/pashov/audits/blob/master/team/md/DefiApp-security-review_2025-05-31.md,DefiApp,,unmatched,home,https://www.coingecko.com/en/coins/home,defillama
+Pashov (team),Hyperstable,2025-06-03,https://github.com/pashov/audits/blob/master/team/md/Hyperstable-security-review_2025-06-03.md,Hyperstable,2025-05-16,prefix,peg,https://www.coingecko.com/en/coins/peg,cg-exact
+Pashov (team),AgoraAccessControl,2025-06-05,https://github.com/pashov/audits/blob/master/team/md/AgoraAccessControl-security-review_2025-06-05.md,AgoraAccessControl,,unmatched,,,unknown
+Pashov (team),AgoraStableSwap,2025-06-05,https://github.com/pashov/audits/blob/master/team/md/AgoraStableSwap-security-review_2025-06-05.md,AgoraStableSwap,,unmatched,,,unknown
+Pashov (team),KittenSwap,2025-06-12,https://github.com/pashov/audits/blob/master/team/md/KittenSwap-security-review_2025-06-12.md,KittenSwap,2025-03-08,prefix,kittenswap,https://www.coingecko.com/en/coins/kittenswap,cg-exact
+Pashov (team),Initia,2025-06-17,https://github.com/pashov/audits/blob/master/team/md/Initia-security-review_2025-06-17.md,Initia,,unmatched,initia,https://www.coingecko.com/en/coins/initia,defillama
+Pashov (team),Hyperbloom,2025-06-24,https://github.com/pashov/audits/blob/master/team/md/Hyperbloom-security-review_2025-06-24.md,Hyperbloom,2025-07-24,exact,,,unknown
+Pashov (team),Pump,2025-06-26,https://github.com/pashov/audits/blob/master/team/md/Pump-security-review_2025-06-26.md,Pump,,unmatched,pump,https://www.coingecko.com/en/coins/pump,cg-ambig
+Pashov (team),Gatekeeper,2025-06-28,https://github.com/pashov/audits/blob/master/team/md/Gatekeeper-security-review_2025-06-28.md,Gatekeeper,,unmatched,,https://dexscreener.com/solana/4SW24uWNaQHUVgBNdWFqEjZ3rFSWoGjuVkQ9Pq7MPnH9,dexscreener
+Pashov (team),Ouroboros,2025-06-30,https://github.com/pashov/audits/blob/master/team/md/Ouroboros-security-review_2025-06-30.md,Ouroboros,2025-05-20,prefix,ouroboros-2,https://www.coingecko.com/en/coins/ouroboros-2,cg-exact
+Pashov (team),Elytra,2025-07-10,https://github.com/pashov/audits/blob/master/team/md/Elytra-security-review_2025-07-10.md,Elytra,,unmatched,elytra,https://www.coingecko.com/en/coins/elytra,cg-ambig
+Pashov (team),EulerEarn,2025-07-25,https://github.com/pashov/audits/blob/master/team/md/EulerEarn-security-review_2025-07-25.md,EulerEarn,,unmatched,,,unknown
+Pashov (team),Resolv,2025-07-25,https://github.com/pashov/audits/blob/master/team/md/Resolv-security-review_2025-07-25.md,Resolv,2025-01-23,exact,resolv,https://www.coingecko.com/en/coins/resolv,defillama
+Pashov (team),Elytra,2025-07-27,https://github.com/pashov/audits/blob/master/team/md/Elytra-security-review_2025-07-27.md,Elytra,,unmatched,elytra,https://www.coingecko.com/en/coins/elytra,cg-ambig
+Pashov (team),Nucleus,2025-07-29,https://github.com/pashov/audits/blob/master/team/md/Nucleus-security-review_2025-07-29.md,Nucleus,2024-12-11,exact,,,unknown
+Pashov (team),KittenSwap,2025-07-31,https://github.com/pashov/audits/blob/master/team/md/KittenSwap-security-review_2025-07-31.md,KittenSwap,2025-03-08,prefix,kittenswap,https://www.coingecko.com/en/coins/kittenswap,cg-exact
+Pashov (team),Starknet,2025-07-31,https://github.com/pashov/audits/blob/master/team/md/Starknet-security-review_2025-07-31.md,Starknet,2026-04-06,prefix,starknet,https://www.coingecko.com/en/coins/starknet,cg-exact
+Pashov (team),MCP,2025-08-07,https://github.com/pashov/audits/blob/master/team/md/MCP-security-review_2025-08-07.md,MCP,,unmatched,mcp-ai,https://www.coingecko.com/en/coins/mcp-ai,cg-ambig
+Pashov (team),RegnumAurum,2025-08-12,https://github.com/pashov/audits/blob/master/team/md/RegnumAurum-security-review_2025-08-12.md,RegnumAurum,,unmatched,,,unknown
+Pashov (team),Elixir,2025-08-17,https://github.com/pashov/audits/blob/master/team/md/Elixir-security-review_2025-08-17.md,Elixir,2024-09-12,exact,elixir-finance,https://www.coingecko.com/en/coins/elixir-finance,defillama
+Pashov (team),Covenant,2025-08-18,https://github.com/pashov/audits/blob/master/team/md/Covenant-security-review_2025-08-18.md,Covenant,2026-05-14,exact,,https://dexscreener.com/solana/4sF3sXJh4yEr3Gn58dgBFfG2Y4grUtvxLMJao9oCSRew,dexscreener
+Pashov (team),RWf(x),2025-08-20,https://github.com/pashov/audits/blob/master/team/md/RWf(x)-security-review_2025-08-20.md,RWf,,unmatched,,,unknown
+Pashov (team),Ostium,2025-08-22,https://github.com/pashov/audits/blob/master/team/md/Ostium-security-review_2025-08-22.md,Ostium,2024-07-27,exact,,https://dexscreener.com/arbitrum/0x09e6a7aDfb8c06f22Adfefd872dE73059d955BE3,dexscreener
+Pashov (team),Funnel,2025-08-27,https://github.com/pashov/audits/blob/master/team/md/Funnel-security-review_2025-08-27.md,Funnel,,unmatched,,,unknown
+Pashov (team),YuzuUSD,2025-08-28,https://github.com/pashov/audits/blob/master/team/md/YuzuUSD-security-review_2025-08-28.md,YuzuUSD,,unmatched,yuzu-usd,https://www.coingecko.com/en/coins/yuzu-usd,cg-exact
+Pashov (team),Hyperbeat,2025-09-03,https://github.com/pashov/audits/blob/master/team/md/Hyperbeat-security-review_2025-09-03.md,Hyperbeat,2025-04-28,prefix,,https://dexscreener.com/optimism/0xE646314e7665f7A3D0BA413e069c2e1C1A404Fb2,dexscreener
+Pashov (team),Ostium,2025-09-07,https://github.com/pashov/audits/blob/master/team/md/Ostium-security-review_2025-09-07.md,Ostium,2024-07-27,exact,,https://dexscreener.com/arbitrum/0x09e6a7aDfb8c06f22Adfefd872dE73059d955BE3,dexscreener
+Pashov (team),Ostium,2025-09-14,https://github.com/pashov/audits/blob/master/team/md/Ostium-security-review_2025-09-14.md,Ostium,2024-07-27,exact,,https://dexscreener.com/arbitrum/0x09e6a7aDfb8c06f22Adfefd872dE73059d955BE3,dexscreener
+Pashov (team),Napier,2025-09-30,https://github.com/pashov/audits/blob/master/team/md/Napier-security-review_2025-09-30.md,Napier,2024-07-02,exact,,,unknown
+Pashov (team),Pump,2025-10-08,https://github.com/pashov/audits/blob/master/team/md/Pump-security-review_2025-10-08.md,Pump,,unmatched,pump,https://www.coingecko.com/en/coins/pump,cg-ambig
+Pashov (team),stHYPE,2025-10-13,https://github.com/pashov/audits/blob/master/team/md/stHYPE-security-review_2025-10-13.md,stHYPE,2025-07-21,exact,staked-hype,https://www.coingecko.com/en/coins/staked-hype,cg-exact
+Pashov (team),BOB-Staking,2025-10-18,https://github.com/pashov/audits/blob/master/team/md/BOB-Staking-security-review_2025-10-18.md,BOB,,unmatched,bob,https://www.coingecko.com/en/coins/bob,cg-ambig
+Pashov (team),Enclave,2025-10-25,https://github.com/pashov/audits/blob/master/team/md/Enclave-security-review_2025-10-25.md,Enclave,,unmatched,,https://dexscreener.com/solana/3TKP7c8CZRRzSn7dh8Yc8LFEuytYCdYWMHxGwAVw4D92,dexscreener
+Pashov (team),WishWish,2025-11-04,https://github.com/pashov/audits/blob/master/team/md/WishWish-security-review_2025-11-04.md,WishWish,,unmatched,,,unknown
+Pashov (team),stHYPE,2025-11-10,https://github.com/pashov/audits/blob/master/team/md/stHYPE-security-review_2025-11-10.md,stHYPE,2025-07-21,exact,staked-hype,https://www.coingecko.com/en/coins/staked-hype,cg-exact
+Pashov (team),HYBUX,2025-11-11,https://github.com/pashov/audits/blob/master/team/md/HYBUX-security-review_2025-11-11.md,HYBUX,,unmatched,hybux,https://www.coingecko.com/en/coins/hybux,cg-ambig
+Pashov (team),Hyperlend,2025-11-21,https://github.com/pashov/audits/blob/master/team/md/Hyperlend-security-review_2025-11-21.md,Hyperlend,2025-03-22,prefix,hyperlend,https://www.coingecko.com/en/coins/hyperlend,cg-exact
+Pashov (team),Biconomy,2025-11-26,https://github.com/pashov/audits/blob/master/team/md/Biconomy-security-review_2025-11-26.md,Biconomy,2024-09-06,prefix,biconomy,https://www.coingecko.com/en/coins/biconomy,cg-exact
+Pashov (team),AmpleEarn,2025-12-12,https://github.com/pashov/audits/blob/master/team/md/AmpleEarn-security-review_2025-12-12.md,AmpleEarn,,unmatched,,,unknown
+Pashov (team),Bio,2025-12-15,https://github.com/pashov/audits/blob/master/team/md/Bio-security-review_2025-12-15.md,Bio,,unmatched,bio-protocol,https://www.coingecko.com/en/coins/bio-protocol,cg-ambig
+Pashov (team),TopStrike,2025-12-18,https://github.com/pashov/audits/blob/master/team/md/TopStrike-security-review_2025-12-18.md,TopStrike,,unmatched,,,unknown
+Pashov (team),Trove,2026-01-04,https://github.com/pashov/audits/blob/master/team/md/Trove-security-review_2026-01-04.md,Trove,,unmatched,trove,https://www.coingecko.com/en/coins/trove,cg-ambig
+Pashov (team),YuzuUSD,2026-01-14,https://github.com/pashov/audits/blob/master/team/md/YuzuUSD-security-review_2026-01-14.md,YuzuUSD,,unmatched,yuzu-usd,https://www.coingecko.com/en/coins/yuzu-usd,cg-exact
+Pashov (team),Hyperlend,2026-01-26,https://github.com/pashov/audits/blob/master/team/md/Hyperlend-security-review_2026-01-26.md,Hyperlend,2025-03-22,prefix,hyperlend,https://www.coingecko.com/en/coins/hyperlend,cg-exact
+Pashov (team),Shred,2026-01-31,https://github.com/pashov/audits/blob/master/team/md/Shred-security-review_2026-01-31.md,Shred,,unmatched,shredn,https://www.coingecko.com/en/coins/shredn,cg-exact
+Pashov (team),Napier,2026-02-06,https://github.com/pashov/audits/blob/master/team/md/Napier-security-review_2026-02-06.md,Napier,2024-07-02,exact,,,unknown
+Pashov (team),Theo,2026-03-19,https://github.com/pashov/audits/blob/master/team/md/Theo-security-review_2026-03-19.md,Theo,,unmatched,,https://dexscreener.com/base/0x0fbcaaf346e1b812a63b2cf196841ed7664ae1d4fa3e9fd93b29266801c15f44,dexscreener
+Pashov (team),Spicenet,2026-04-06,https://github.com/pashov/audits/blob/master/team/md/Spicenet-security-review_2026-04-06.md,Spicenet,,unmatched,,,unknown
+Pashov (team),BNBChain,2026-04-30,https://github.com/pashov/audits/blob/master/team/md/BNBChain-security-review_2026-04-30.md,BNBChain,,unmatched,,https://dexscreener.com/bsc/0xe69A0eA53F7464349122B5c9848a27166F0eEe2f,dexscreener
+PeckShield,Palio,2025-05-20,https://github.com/peckshield/publications/tree/master/audit_reports,Palio,,unmatched,palio,https://www.coingecko.com/en/coins/palio,cg-exact
+PeckShield,Xterio-Staking,2025-05-28,https://github.com/peckshield/publications/tree/master/audit_reports,Xterio,,unmatched,xterio,https://www.coingecko.com/en/coins/xterio,cg-exact
+PeckShield,AIT,2025-06-05,https://github.com/peckshield/publications/tree/master/audit_reports,AIT,,unmatched,aimalls,https://www.coingecko.com/en/coins/aimalls,cg-ambig
+PeckShield,AsteroidX,2025-06-05,https://github.com/peckshield/publications/tree/master/audit_reports,AsteroidX,,unmatched,,,unknown
+PeckShield,ZKFI,2025-06-16,https://github.com/peckshield/publications/tree/master/audit_reports,ZKFI,,unmatched,,,unknown
+PeckShield,SparkleX-Earning,2025-07-11,https://github.com/peckshield/publications/tree/master/audit_reports,SparkleX,2025-07-24,exact,,,unknown
+PeckShield,SparkleX-Farming,2025-07-14,https://github.com/peckshield/publications/tree/master/audit_reports,SparkleX,2025-07-24,exact,,,unknown
+PeckShield,Blackhole-AlgebraPools,2025-07-21,https://github.com/peckshield/publications/tree/master/audit_reports,Blackhole,2025-07-14,prefix,blackhole,https://www.coingecko.com/en/coins/blackhole,cg-ambig
+PeckShield,HyperSwapX-V2/V3,2025-07-22,https://github.com/peckshield/publications/tree/master/audit_reports,HyperSwapX,,unmatched,,,unknown
+PeckShield,Hybra,2025-07-25,https://github.com/peckshield/publications/tree/master/audit_reports,Hybra,,unmatched,,,unknown
+PeckShield,XSwapRouter,2025-08-22,https://github.com/peckshield/publications/tree/master/audit_reports,XSwapRouter,,unmatched,,,unknown
+PeckShield,NarwhalCasino,2025-09-15,https://github.com/peckshield/publications/tree/master/audit_reports,NarwhalCasino,,unmatched,,,unknown
+PeckShield,R2,2025-09-17,https://github.com/peckshield/publications/tree/master/audit_reports,R2,,unmatched,,,unknown
+PeckShield,UNCXVesting,2025-09-18,https://github.com/peckshield/publications/tree/master/audit_reports,UNCXVesting,,unmatched,,,unknown
+PeckShield,OnyxDAORegistry,2025-09-26,https://github.com/peckshield/publications/tree/master/audit_reports,OnyxDAORegistry,,unmatched,,,unknown
+PeckShield,Hybra-ve33,2025-10-02,https://github.com/peckshield/publications/tree/master/audit_reports,Hybra,,unmatched,,,unknown
+PeckShield,SparkleX-UnisV3Strategy,2025-10-04,https://github.com/peckshield/publications/tree/master/audit_reports,SparkleX,2025-07-24,exact,,,unknown
+PeckShield,Orama,2025-10-10,https://github.com/peckshield/publications/tree/master/audit_reports,Orama,,unmatched,,https://dexscreener.com/ethereum/0xa0366d70dab23ef4afc1d27c72d389068bfc89c2962a0084accd0c3b29431d7a,dexscreener
+PeckShield,KOPs,2025-10-14,https://github.com/peckshield/publications/tree/master/audit_reports,KOPs,,unmatched,,,unknown
+PeckShield,BetterBank,2025-10-15,https://github.com/peckshield/publications/tree/master/audit_reports,BetterBank,2025-08-20,exact,,,unknown
+PeckShield,PRJX,2025-10-21,https://github.com/peckshield/publications/tree/master/audit_reports,PRJX,,unmatched,,,unknown
+PeckShield,Avix,2025-10-22,https://github.com/peckshield/publications/tree/master/audit_reports,Avix,,unmatched,,https://dexscreener.com/ethereum/0x0e550eFde3E9875e05Be2d24b52DAD6Ce2155364,dexscreener
+PeckShield,Hybra,2025-10-22,https://github.com/peckshield/publications/tree/master/audit_reports,Hybra,,unmatched,,,unknown
+PeckShield,AltixStaking,2025-10-23,https://github.com/peckshield/publications/tree/master/audit_reports,AltixStaking,,unmatched,,,unknown
+PeckShield,GCOW,2025-11-21,https://github.com/peckshield/publications/tree/master/audit_reports,GCOW,,unmatched,,https://dexscreener.com/bsc/0x3e2EF19AE4211C8808305306E84De715C636A137,dexscreener
+PeckShield,AllDeFi,2026-01-02,https://github.com/peckshield/publications/tree/master/audit_reports,AllDeFi,,unmatched,,,unknown
+PeckShield,Thorswap-Migration,2026-03-10,https://github.com/peckshield/publications/tree/master/audit_reports,Thorswap,2025-11-03,exact,thorswap,https://www.coingecko.com/en/coins/thorswap,defillama
+PeckShield,Glidr,2026-03-28,https://github.com/peckshield/publications/tree/master/audit_reports,Glidr,,unmatched,glidr,https://www.coingecko.com/en/coins/glidr,cg-ambig
+PeckShield,Melt,2026-03-28,https://github.com/peckshield/publications/tree/master/audit_reports,Melt,,unmatched,,https://dexscreener.com/base/0x8fa9d073da7c2c1cd98877bc28c2e79cae721e1da44041d84dceff9b3c96a99f,dexscreener
+PeckShield,AtomicaCore,2026-03-30,https://github.com/peckshield/publications/tree/master/audit_reports,AtomicaCore,,unmatched,,,unknown
+PeckShield,Thorswap Migration,2026-04-05,https://github.com/peckshield/publications/tree/master/audit_reports,Thorswap Migration,,unmatched,thorswap,https://www.coingecko.com/en/coins/thorswap,defillama
+PeckShield,Melt,2026-04-13,https://github.com/peckshield/publications/tree/master/audit_reports,Melt,,unmatched,,https://dexscreener.com/base/0x8fa9d073da7c2c1cd98877bc28c2e79cae721e1da44041d84dceff9b3c96a99f,dexscreener
+Sherlock,Native Smart Contract V2,2025-05-29,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2025.05.29%20-%20Final%20-%20Native%20Smart%20Contract%20V2%20Audit%20Report.pdf,Native Smart Contract V2,,unmatched,native-2,https://www.coingecko.com/en/coins/native-2,cg-ambig
+Sherlock,Seamless Protocol,2025-06-05,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2025.06.05%20-%20Final%20-%20Seamless%20Protocol%20Collaborative%20Audit%20Report%201749131188.pdf,Seamless Protocol,,unmatched,seamless-protocol,https://www.coingecko.com/en/coins/seamless-protocol,cg-exact
+Sherlock,ApeBond,2025-06-27,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2025.06.27%20-%20Final%20-%20ApeBond%20Collaborative%20Audit%20Report%201751030104.pdf,ApeBond,2024-02-21,prefix,abond,https://www.coingecko.com/en/coins/abond,cg-exact
+Sherlock,Notional Exponent,2025-07-18,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2025.07.18%20-%20Final%20-%20Notional%20Exponent%20Audit%20Report.pdf,Notional Exponent,2026-01-28,exact,,https://dexscreener.com/ethereum/0x5122E01D819E58BB2E22528c0D68D310f0AA6FD7,dexscreener
+Sherlock,Malda,2025-08-14,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2025.08.14%20-%20Final%20-%20Malda%20Audit%20Report.pdf,Malda,,unmatched,,,unknown
+Sherlock,Highway,2025-08-15,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2025.08.15%20-%20Final%20-%20Highway%20Collaborative%20Audit%20Report%201755278424.pdf,Highway,,unmatched,,https://dexscreener.com/solana/5xWWerL2VFYoYfHwCUtfF97hqjBmtchQKAjqBBNhy8CS,dexscreener
+Sherlock,Report - Hydrex,2025-08-20,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2025.08.20%20-%20Final%20Report%20-%20Hydrex%20Collaborative%20Audit%20Report.pdf,Report,,unmatched,,,unknown
+Sherlock,Neutrl Protocol,2025-08-24,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2025.08.24%20-%20Final%20-%20Neutrl%20Protocol%20Audit%20Report.pdf,Neutrl Protocol,,unmatched,,,unknown
+Sherlock,Football.Fun,2025-09-10,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2025.09.10%20-%20Final%20-%20Football.Fun%20Collaborative%20Audit%20Report%201757498747.pdf,Football.Fun,,unmatched,,,unknown
+Sherlock,USG - Tangent,2025-09-11,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2025.09.11%20-%20Final%20-%20USG%20-%20Tangent%20Audit%20Report.pdf,USG,,unmatched,,https://dexscreener.com/ethereum/0x97BA10115da528c113462EDE9C20D7adc806D93f,dexscreener
+Sherlock,Atleta Network,2025-10-16,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2025.10.16%20-%20Final%20-%20Atleta%20Network%20Collaborative%20Audit%20Report.pdf,Atleta Network,,unmatched,,,unknown
+Sherlock,Vesu Vaults,2025-10-31,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2025.10.31%20-%20Final%20-%20Vesu%20Vaults%20Collaborative%20Audit%20Report%201761914943.pdf,Vesu Vaults,,unmatched,,https://dexscreener.com/solana/7WwZwEr6UErTjsnnznqUtVJRi6BvGoj6vEsuMZkJi1oZ,dexscreener
+Sherlock,Football.Fun,2025-11-06,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2025.11.06%20-%20Final%20-%20Football.Fun%20Collaborative%20Audit%20Report%201762392691%20(1).pdf,Football.Fun,,unmatched,,,unknown
+Sherlock,Prodigy Finance,2025-12-09,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2025.12.09%20-%20Final%20-%20Prodigy%20Finance%20Collaborative%20Audit%20Report%201765292688.pdf,Prodigy Finance,,unmatched,,https://dexscreener.com/base/0x1524a14C55f097bb54F0b24383f3ae3e3743804A,dexscreener
+Sherlock,Vesu,2025-12-10,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2025.12.10%20-%20Final%20-%20Vesu%20Collaborative%20Audit%20Report%201765410223.pdf,Vesu,2024-07-12,exact,,https://dexscreener.com/solana/7WwZwEr6UErTjsnnznqUtVJRi6BvGoj6vEsuMZkJi1oZ,dexscreener
+Sherlock,Fluent,2025-12-16,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2025.12.16%20-%20Final%20-%20Fluent%20Collaborative%20Audit%20Report%201765847709.pdf,Fluent,,unmatched,fluent-network,https://www.coingecko.com/en/coins/fluent-network,cg-exact
+Sherlock,Atleta Network,2026-01-21,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2026.01.21%20-%20Final%20-%20Atleta%20Network%20Collaborative%20Audit%20Report%201768993820.pdf,Atleta Network,,unmatched,,,unknown
+Sherlock,Nuva Labs,2026-01-23,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2026.01.23%20-%20Final%20-%20Nuva%20Labs%20Collaborative%20Audit%20Report%201769163881.pdf,Nuva Labs,,unmatched,,https://dexscreener.com/solana/3wxhFgvVYGStoQj3XvMArNQF66WamWcVy4EgwBJfK1bM,dexscreener
+Sherlock,YieldFi,2026-02-03,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2026.02.03%20-%20Final%20-%20YieldFi%20Collaborative%20Audit%20Report%201770139561.pdf,YieldFi,2025-01-06,exact,,https://dexscreener.com/bsc/0x638D8C329801F8eE1501AB352e0C8f9B660495d0,dexscreener
+Sherlock,Tori Finance,2026-02-10,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2026.02.10%20-%20Final%20-%20Tori%20Finance%20Collaborative%20Audit%20Report%201770734349.pdf,Tori Finance,,unmatched,,https://dexscreener.com/bsc/0x07278B6AD14f49499f4a25B850249E2C2206Ff07,dexscreener
+Sherlock,Fluent,2026-02-18,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2026.02.18%20-%20Final%20-%20Fluent%20Collaborative%20Audit%20Report%201771428647.pdf,Fluent,,unmatched,fluent-network,https://www.coingecko.com/en/coins/fluent-network,cg-exact
+Sherlock,EasyA Kickstart,2026-02-27,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2026.02.27%20-%20Final%20-%20EasyA%20Kickstart%20Collaborative%20Audit%20Report%201772158857.pdf,EasyA Kickstart,2026-05-01,exact,,https://dexscreener.com/solana/27qb7nBLx1wBmTn7JFy9EmkcmXmFszp4AGEfBq7VwQ1v,dexscreener
+Sherlock,veil.cash,2026-03-10,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2026.03.10%20-%20Final%20-%20veil.cash%20Collaborative%20Audit%20Report%201773152467.pdf,veil.cash,2025-04-30,exact,veil-token,https://www.coingecko.com/en/coins/veil-token,defillama
+Sherlock,Vesu,2026-03-18,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2026.03.18%20-%20Final%20-%20Vesu%20Collaborative%20Audit%20Report%201773874144.pdf,Vesu,2024-07-12,exact,,https://dexscreener.com/solana/7WwZwEr6UErTjsnnznqUtVJRi6BvGoj6vEsuMZkJi1oZ,dexscreener
+Shieldify,Added harmonix,2025-05-21,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added harmonix,,unmatched,,https://dexscreener.com/hyperevm/0x9e40194F97e3CBA554CF0095d5d8C415f1fBDF3f,dexscreener
+Shieldify,Added Terplayer(Hodl),2025-06-04,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added Terplayer,,unmatched,,,unknown
+Shieldify,Added Möbius Exchange,2025-06-10,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added Möbius Exchange,,unmatched,,,unknown
+Shieldify,Added PenguinGotchi,2025-06-10,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added PenguinGotchi,,unmatched,,,unknown
+Shieldify,Added Multipli,2025-06-11,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added Multipli,,unmatched,,https://dexscreener.com/bsc/0xcF2C3aF91B5A55E283a8A8C2932B88009B557b4a,dexscreener
+Shieldify,README.md,2025-06-18,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,README.md,,unmatched,,,unknown
+Shieldify,Added Onchain Heroes,2025-06-30,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added Onchain Heroes,,unmatched,onchain,https://www.coingecko.com/en/coins/onchain,cg-ambig
+Shieldify,Added Credifi,2025-07-04,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added Credifi,,unmatched,,,unknown
+Shieldify,Added DaosLive,2025-07-08,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added DaosLive,,unmatched,,,unknown
+Shieldify,Added Multipli Vault,2025-07-11,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added Multipli Vault,,unmatched,,https://dexscreener.com/solana/Mr8yroJ1BPeWvupdh76yAsuJGJsSZSRUDXGypS4nsET,dexscreener
+Shieldify,Added GlueX V2,2025-07-16,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added GlueX V2,,unmatched,,,unknown
+Shieldify,Added Etherspot,2025-07-20,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added Etherspot,,unmatched,,,unknown
+Shieldify,Added   for Onchain Heroes S2 (Phase2),2025-08-05,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added   for Onchain Heroes S2,,unmatched,force-protocol,https://www.coingecko.com/en/coins/force-protocol,cg-exact
+Shieldify,Updated Daos live name to PudgyDAOs,2025-08-07,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Updated Daos live name to PudgyDAOs,,unmatched,,https://dexscreener.com/bsc/0x37924e3D522f936422587c7a03EB7773583258cd,dexscreener
+Shieldify,Added   for Onchain Heroes - Genesis Bridge,2025-08-27,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added   for Onchain Heroes,,unmatched,force-protocol,https://www.coingecko.com/en/coins/force-protocol,cg-exact
+Shieldify,Added Beetle Game,2025-08-30,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added Beetle Game,,unmatched,sisyphean-beetle,https://www.coingecko.com/en/coins/sisyphean-beetle,cg-exact
+Shieldify,Added BeraRoot  repor,2025-09-04,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added BeraRoot  repor,,unmatched,,,unknown
+Shieldify,Added two  reports for Terplayer,2025-09-17,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added two  reports for Terplayer,,unmatched,,,unknown
+Shieldify,Added SolusClub,2025-09-25,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added SolusClub,,unmatched,,,unknown
+Shieldify,Added new  for Etherspot - Gas Tank Paymaster Module,2025-10-03,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added new  for Etherspot,,unmatched,,https://dexscreener.com/arbitrum/0x14af1804DBbf7D621ecC2901EEF292a24A0260eA,dexscreener
+Shieldify,Added Honeypot Finance,2025-10-08,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added Honeypot Finance,,unmatched,,https://dexscreener.com/bsc/0x2eC42C18Fdd52Eb20Ae12E9C4C96FC7cb63aCbeC,dexscreener
+Shieldify,Added Spellborne,2025-10-09,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added Spellborne,,unmatched,,,unknown
+Shieldify,PudgyDAOs-,2025-10-17,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,PudgyDAOs,,unmatched,,,unknown
+Shieldify,Added Pudgy Strategy,2025-10-21,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added Pudgy Strategy,,unmatched,pudgystrategy,https://www.coingecko.com/en/coins/pudgystrategy,cg-ambig
+Shieldify,Added Colb Finance,2025-11-03,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added Colb Finance,,unmatched,,,unknown
+Shieldify,Added Spellborne,2025-11-07,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added Spellborne,,unmatched,,,unknown
+Shieldify,Added Harmonix Finance  reports for HAR Token Sale and Vesting contractss,2025-12-11,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added Harmonix Finance  reports for HAR Token Sale and Vesting contractss,,unmatched,harmonix-finance,https://www.coingecko.com/en/coins/harmonix-finance,defillama
+Shieldify,Added Prime Vaults,2025-12-17,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added Prime Vaults,,unmatched,prime-2,https://www.coingecko.com/en/coins/prime-2,cg-ambig
+Shieldify,Added Toki,2025-12-17,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added Toki,,unmatched,toki-2,https://www.coingecko.com/en/coins/toki-2,cg-ambig
+Shieldify,Added ColbFinance Web2,2025-12-18,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added ColbFinance Web2,,unmatched,,https://dexscreener.com/bsc/0x25e98856c6DD37FE1e7C8944B752bf54C5194444:4meme,dexscreener
+Shieldify,Added Tollan Universe,2025-12-21,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added Tollan Universe,,unmatched,,https://dexscreener.com/solana/3tUSDMPbdqgiNrCN2gxUqD94e6omZPP2bZfKsGDiSBHY,dexscreener
+Shieldify,Added Shiny,2026-01-15,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added Shiny,,unmatched,,https://dexscreener.com/solana/CTDpCZejs8oi4dwGNqYZgHxr8GRj86PSMGsAz3cgKPYq,dexscreener
+Shieldify,Added Shiny - Payment Router,2026-01-22,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added Shiny,,unmatched,,https://dexscreener.com/solana/CTDpCZejs8oi4dwGNqYZgHxr8GRj86PSMGsAz3cgKPYq,dexscreener
+Shieldify,Added Rewardy Wallet,2026-01-28,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added Rewardy Wallet,,unmatched,,,unknown
+Shieldify,Added Roots of Embervault - Ruyui,2026-01-28,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added Roots of Embervault,,unmatched,mead-2,https://www.coingecko.com/en/coins/mead-2,defillama
+Shieldify,Added SoulsClub Wheel,2026-02-03,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added SoulsClub Wheel,,unmatched,,https://dexscreener.com/ethereum/0x40bc9509709e38c6d3b4a2f78f3cc0b8064cd8ade1a5fde0d29df017c27bbfd6,dexscreener
+Shieldify,Added Onchain Heroes,2026-02-04,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added Onchain Heroes,,unmatched,onchain,https://www.coingecko.com/en/coins/onchain,cg-ambig
+Shieldify,Added HLOS - Hyperliquid,2026-03-10,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added HLOS,,unmatched,,,unknown
+Shieldify,Updated HLOS,2026-03-11,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Updated HLOS,,unmatched,,,unknown
+Shieldify,Added Abster,2026-03-13,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added Abster,,unmatched,abster,https://www.coingecko.com/en/coins/abster,cg-ambig
+Shieldify,Added Primev - Fast Settlement V3,2026-03-13,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added Primev,,unmatched,,,unknown
+Shieldify,Added Star Wolvez,2026-03-31,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added Star Wolvez,,unmatched,star,https://www.coingecko.com/en/coins/star,cg-ambig
+Shieldify,Added Tulpea/SpringX  reports,2026-04-08,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added Tulpea/SpringX  reports,,unmatched,,,unknown
+Shieldify,Added two reports,2026-04-09,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added two reports,,unmatched,,https://dexscreener.com/bsc/0xB4Db9FCdA97fd7B02eAf1e8317E6DdB04BaCC1AF,dexscreener
+Shieldify,Updated,2026-04-09,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Updated,,unmatched,,,unknown
+Shieldify,Added DEPTH Protocol,2026-04-14,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added DEPTH Protocol,,unmatched,depth-token,https://www.coingecko.com/en/coins/depth-token,defillama
+Shieldify,Added Topaz,2026-04-27,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added Topaz,,unmatched,,,unknown
+Shieldify,updated,2026-04-27,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,updated,,unmatched,,,unknown
+Shieldify,Added OnchainHeroes Valor,2026-04-28,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,Added OnchainHeroes Valor,,unmatched,,https://dexscreener.com/solana/5mkCC42J6CxRf4i1wzggrnujbLedmtVsQtnkngwaLw4P,dexscreener
+Shieldify,OnchainHeroes-Valor-,2026-04-29,https://github.com/Shieldify-Security/audits-portfolio/tree/main/reports,OnchainHeroes,,unmatched,,,unknown
+Spearbit,Superform v2 periphery,2025-06-01,https://github.com/spearbit/portfolio/blob/master/pdfs/Superform-v2-periphery-Spearbit-Security-Review-June-2025.pdf,Superform v2 periphery,,unmatched,superform,https://www.coingecko.com/en/coins/superform,cg-exact
+Spearbit,Aragon,2025-07-01,https://github.com/spearbit/portfolio/blob/master/pdfs/Aragon-Spearbit-Security-Review-July-2025.pdf,Aragon,,unmatched,aragon,https://www.coingecko.com/en/coins/aragon,defillama
+Spearbit,Neutrl,2025-07-01,https://github.com/spearbit/portfolio/blob/master/pdfs/Neutrl-Spearbit-Security-Review-July-2025.pdf,Neutrl,,unmatched,,https://dexscreener.com/ethereum/0x7E19F0253A564e026C63eeAA9338d6DBddeF3b09,dexscreener
+Spearbit,Stackup,2025-07-01,https://github.com/spearbit/portfolio/blob/master/pdfs/Stackup-Spearbit-Security-Review-July-2025.pdf,Stackup,,unmatched,,,unknown
+Spearbit,Etherex Contracts,2025-08-01,https://github.com/spearbit/portfolio/blob/master/pdfs/Etherex-Contracts-Spearbit-Security-Review-August-2025.pdf,Etherex Contracts,,unmatched,etherex,https://www.coingecko.com/en/coins/etherex,cg-exact
+Spearbit,Morpho Vaults v2 fixes,2025-08-01,https://github.com/spearbit/portfolio/blob/master/pdfs/Morpho-Vaults-v2-fixes-Spearbit-Security-Review-August-2025.pdf,Morpho Vaults v2 fixes,,unmatched,morpho,https://www.coingecko.com/en/coins/morpho,cg-ambig
+Spearbit,Beets Looped Sonic,2025-09-01,https://github.com/spearbit/portfolio/blob/master/pdfs/Beets-Looped-Sonic-Spearbit-Security-Review-September-2025.pdf,Beets Looped Sonic,,unmatched,beets,https://www.coingecko.com/en/coins/beets,cg-ambig
+Spearbit,Monad,2025-09-01,https://github.com/spearbit/portfolio/blob/master/pdfs/Monad-Spearbit-Security-Review-September-2025.pdf,Monad,,unmatched,monad,https://www.coingecko.com/en/coins/monad,defillama
+Spearbit,Morpho,2025-09-01,https://github.com/spearbit/portfolio/blob/master/pdfs/Morpho-Spearbit-Security-Review-September-2025.pdf,Morpho,2024-01-14,alias,morpho,https://www.coingecko.com/en/coins/morpho,cg-ambig
+Spearbit,Optimism Verify Upgrade16,2025-09-01,https://github.com/spearbit/portfolio/blob/master/pdfs/Optimism-Verify-Upgrade16-Spearbit-Security-Review-September-2025.pdf,Optimism Verify Upgrade16,,unmatched,optimism,https://www.coingecko.com/en/coins/optimism,cg-exact
+Spearbit,Steakhouse App Web2,2025-09-01,https://github.com/spearbit/portfolio/blob/master/pdfs/Steakhouse-App-Web2-Spearbit-Security-Review-September-2025.pdf,Steakhouse App Web2,,unmatched,,https://dexscreener.com/cronos/0x0A7A29A0dF6F2442e6270dc63DbA4dB8242fB616,dexscreener
+Spearbit,Kyber Hook Uniswap Foundation,2025-10-01,https://github.com/spearbit/portfolio/blob/master/pdfs/Kyber-Hook-Uniswap-Foundation-Spearbit-Security-Review-October-2025.pdf,Kyber Hook Uniswap Foundation,,unmatched,,https://dexscreener.com/solana/6botnAzs5mjPiEWGDbE42jHzqSaZeVKnbD98cmAaGByA,dexscreener
+Spearbit,Aragon Generic Money,2025-11-01,https://github.com/spearbit/portfolio/blob/master/pdfs/Aragon-Generic-Money-Spearbit-Security-Review-November-2025.pdf,Aragon Generic Money,,unmatched,aragon,https://www.coingecko.com/en/coins/aragon,defillama
+Spearbit,Kinetiq,2025-11-01,https://github.com/spearbit/portfolio/blob/master/pdfs/Kinetiq-Spearbit-Security-Review-November-2025.pdf,Kinetiq,2025-07-17,prefix,kinetiq,https://www.coingecko.com/en/coins/kinetiq,cg-exact
+Spearbit,Strong DAO,2025-12-01,https://github.com/spearbit/portfolio/blob/master/pdfs/Strong-DAO-Spearbit-Security-Review-December-2025.pdf,Strong DAO,,unmatched,strong,https://www.coingecko.com/en/coins/strong,cg-ambig
+Spearbit,Buck Labs,2026-01-01,https://github.com/spearbit/portfolio/blob/master/pdfs/Buck-Labs-Spearbit-Security-Review-January-2026.pdf,Buck Labs,,unmatched,buck-2,https://www.coingecko.com/en/coins/buck-2,cg-ambig
+Spearbit,Tenbin,2026-01-01,https://github.com/spearbit/portfolio/blob/master/pdfs/Tenbin-Spearbit-Security-Review-January-2026.pdf,Tenbin,,unmatched,,https://dexscreener.com/ethereum/0x106f078085f8190a36428bc2246d50035512e6a04209000cebf30ddda14b2e7d,dexscreener
+Trail of Bits,reserve protocol security review and fix review,2025-05-22,https://github.com/trailofbits/publications/tree/master/reviews,reserve protocol security review and fix review,,unmatched,reserve-3,https://www.coingecko.com/en/coins/reserve-3,cg-ambig
+Trail of Bits,Axiom Halo2,2025-05-28,https://github.com/trailofbits/publications/tree/master/reviews,Axiom Halo2,,unmatched,axiom,https://www.coingecko.com/en/coins/axiom,cg-ambig
+Trail of Bits,Lagrange LAToken,2025-05-28,https://github.com/trailofbits/publications/tree/master/reviews,Lagrange LAToken,,unmatched,lagrange,https://www.coingecko.com/en/coins/lagrange,cg-exact
+Trail of Bits,Swap Coffee,2025-05-30,https://github.com/trailofbits/publications/tree/master/reviews,Swap Coffee,,unmatched,pacaswap,https://www.coingecko.com/en/coins/pacaswap,cg-ambig
+Trail of Bits,Whales DMCC Nominators and Holders,2025-06-02,https://github.com/trailofbits/publications/tree/master/reviews,Whales DMCC Nominators and Holders,,unmatched,whales-market,https://www.coingecko.com/en/coins/whales-market,cg-exact
+Trail of Bits,mint/burn and block hash pusher,2025-06-02,https://github.com/trailofbits/publications/tree/master/reviews,mint/burn and block hash pusher,,unmatched,,https://dexscreener.com/solana/G8z4q2RV7fELivshLkFXiQbRBFEP6bAAS3tJHZUyjmGe,dexscreener
+Trail of Bits,FIVA yield tokenization and Evaa integration,2025-06-03,https://github.com/trailofbits/publications/tree/master/reviews,FIVA yield tokenization and Evaa integration,,unmatched,,https://dexscreener.com/bsc/0x26deB24a2623Cf54452Ab5183E2C34551831D54d,dexscreener
+Trail of Bits,Otim,2025-06-05,https://github.com/trailofbits/publications/tree/master/reviews,Otim,,unmatched,,,unknown
+Trail of Bits,Fabric Labs Zipper Protocol,2025-06-06,https://github.com/trailofbits/publications/tree/master/reviews,Fabric Labs Zipper Protocol,,unmatched,fabric,https://www.coingecko.com/en/coins/fabric,defillama
+Trail of Bits,Silence Labs Silent Shard,2025-06-09,https://github.com/trailofbits/publications/tree/master/reviews,Silence Labs Silent Shard,,unmatched,,https://dexscreener.com/solana/3wxhFgvVYGStoQj3XvMArNQF66WamWcVy4EgwBJfK1bM,dexscreener
+Trail of Bits,Bacon Labs Bunni v2,2025-06-13,https://github.com/trailofbits/publications/tree/master/reviews,Bacon Labs Bunni v2,,unmatched,bank-of-america-ondo-tokenized-stocks,https://www.coingecko.com/en/coins/bank-of-america-ondo-tokenized-stocks,cg-exact
+Trail of Bits,Offchain SetCoreGovernorQuorumAction,2025-06-13,https://github.com/trailofbits/publications/tree/master/reviews,Offchain SetCoreGovernorQuorumAction,,unmatched,offchain,https://www.coingecko.com/en/coins/offchain,cg-ambig
+Trail of Bits,Reserve Protocol Solidity 4.0.0,2025-06-18,https://github.com/trailofbits/publications/tree/master/reviews,Reserve Protocol Solidity 4.0.0,,unmatched,reserve-3,https://www.coingecko.com/en/coins/reserve-3,cg-ambig
+Trail of Bits,Polygon Labs Iden3 Circuits,2025-07-09,https://github.com/trailofbits/publications/tree/master/reviews,Polygon Labs Iden3 Circuits,,unmatched,,https://dexscreener.com/solana/768zza7WTmR4Bq9zvFXKpPgKQbTzJgZn8UmghWZNx9kR,dexscreener
+Trail of Bits,Scroll Feynman upgrade,2025-07-10,https://github.com/trailofbits/publications/tree/master/reviews,Scroll Feynman upgrade,,unmatched,scroll,https://www.coingecko.com/en/coins/scroll,cg-exact
+Trail of Bits,updated Swap Coffee TON DEX,2025-07-10,https://github.com/trailofbits/publications/tree/master/reviews,updated Swap Coffee TON DEX,,unmatched,pacaswap,https://www.coingecko.com/en/coins/pacaswap,cg-ambig
+Trail of Bits,updated Swap Coffee,2025-07-11,https://github.com/trailofbits/publications/tree/master/reviews,updated Swap Coffee,,unmatched,pacaswap,https://www.coingecko.com/en/coins/pacaswap,cg-ambig
+Trail of Bits,CAP Labs,2025-07-21,https://github.com/trailofbits/publications/tree/master/reviews,CAP Labs,,unmatched,cap-2,https://www.coingecko.com/en/coins/cap-2,cg-ambig
+Trail of Bits,Swap Coffee TON DEX,2025-07-23,https://github.com/trailofbits/publications/tree/master/reviews,Swap Coffee TON DEX,,unmatched,pacaswap,https://www.coingecko.com/en/coins/pacaswap,cg-ambig
+Trail of Bits,4 2023 Solana,2025-08-07,https://github.com/trailofbits/publications/tree/master/reviews,4 2023 Solana,,unmatched,,https://dexscreener.com/solana/GhhUiNcoFKEtZ9RTGd1DgHHouDAJrW9DDADmX13jdGEY,dexscreener
+Trail of Bits,gemini smart wallet,2025-08-26,https://github.com/trailofbits/publications/tree/master/reviews,gemini smart wallet,,unmatched,gemini-2,https://www.coingecko.com/en/coins/gemini-2,cg-ambig
+Trail of Bits,Meta Whatsapp private processing,2025-08-27,https://github.com/trailofbits/publications/tree/master/reviews,Meta Whatsapp private processing,,unmatched,meta-2,https://www.coingecko.com/en/coins/meta-2,cg-ambig
+Trail of Bits,EVAA Finance,2025-08-28,https://github.com/trailofbits/publications/tree/master/reviews,EVAA Finance,,unmatched,evaa-protocol,https://www.coingecko.com/en/coins/evaa-protocol,cg-exact
+Trail of Bits,Discord E2EE WebAssembly,2025-09-02,https://github.com/trailofbits/publications/tree/master/reviews,Discord E2EE WebAssembly,,unmatched,,https://dexscreener.com/bsc/0xE7E2EEe1e3Cda395f87Ef609C6D3bb1430FE8767,dexscreener
+Trail of Bits,report and update README with,2025-09-05,https://github.com/trailofbits/publications/tree/master/reviews,report and update README with,,unmatched,,https://dexscreener.com/solana/Hbi14thnGfHncVpbdbKMzPgGg2UX5o8WWP2NYrSiaLTR,dexscreener
+Trail of Bits,Google Longfellow,2025-09-11,https://github.com/trailofbits/publications/tree/master/reviews,Google Longfellow,,unmatched,,https://dexscreener.com/solana/5aKNfxWikh2h1VVCKh22PNGaoUpeKc6rK8AvBRnuTAGy,dexscreener
+Trail of Bits,Shape token,2025-09-12,https://github.com/trailofbits/publications/tree/master/reviews,Shape token,,unmatched,shape,https://www.coingecko.com/en/coins/shape,cg-ambig
+Trail of Bits,Radius Technology EVMAuth,2025-10-03,https://github.com/trailofbits/publications/tree/master/reviews,Radius Technology EVMAuth,,unmatched,,,unknown
+Trail of Bits,VeChain VeChainThor Hayabusa Upgrade,2025-10-24,https://github.com/trailofbits/publications/tree/master/reviews,VeChain VeChainThor Hayabusa Upgrade,,unmatched,vechain,https://www.coingecko.com/en/coins/vechain,cg-exact
+Trail of Bits,Oisy,2025-11-26,https://github.com/trailofbits/publications/tree/master/reviews,Oisy,,unmatched,,,unknown
+Trail of Bits,3 Offchain,2025-12-01,https://github.com/trailofbits/publications/tree/master/reviews,3 Offchain,,unmatched,offchain,https://www.coingecko.com/en/coins/offchain,cg-ambig
+Trail of Bits,AvalancheGo,2025-12-01,https://github.com/trailofbits/publications/tree/master/reviews,AvalancheGo,,unmatched,,,unknown
+Trail of Bits,Offchain quorum changes,2025-12-08,https://github.com/trailofbits/publications/tree/master/reviews,Offchain quorum changes,,unmatched,offchain,https://www.coingecko.com/en/coins/offchain,cg-ambig
+Trail of Bits,Zoo KittyCAD,2025-12-16,https://github.com/trailofbits/publications/tree/master/reviews,Zoo KittyCAD,,unmatched,zoo,https://www.coingecko.com/en/coins/zoo,cg-ambig
+Trail of Bits,new,2026-02-02,https://github.com/trailofbits/publications/tree/master/reviews,new,,unmatched,,https://dexscreener.com/arbitrum/0x14af1804DBbf7D621ecC2901EEF292a24A0260eA,dexscreener
+Trail of Bits,Aave v4,2026-02-10,https://github.com/trailofbits/publications/tree/master/reviews,Aave v4,2026-03-30,exact,aave,https://www.coingecko.com/en/coins/aave,cg-ambig
+Trail of Bits,two Anza,2026-02-27,https://github.com/trailofbits/publications/tree/master/reviews,two Anza,,unmatched,,,unknown
+Trail of Bits,Anza BLS Signatures,2026-03-06,https://github.com/trailofbits/publications/tree/master/reviews,Anza BLS Signatures,,unmatched,,https://dexscreener.com/pulsechain/0xAFAB18095911cDa620834BD6F7Fa1e917A18ADc7,dexscreener
+Trail of Bits,Franklin Templeton Aptos,2026-03-12,https://github.com/trailofbits/publications/tree/master/reviews,Franklin Templeton Aptos,,unmatched,franklin,https://www.coingecko.com/en/coins/franklin,cg-exact
+Trail of Bits,Liquidium cross chain,2026-03-13,https://github.com/trailofbits/publications/tree/master/reviews,Liquidium cross chain,,unmatched,liquidium-token,https://www.coingecko.com/en/coins/liquidium-token,defillama
+Trail of Bits,Shape TokenLock,2026-04-07,https://github.com/trailofbits/publications/tree/master/reviews,Shape TokenLock,,unmatched,shape,https://www.coingecko.com/en/coins/shape,cg-ambig
+Trail of Bits,Gensyn Delphi DPM,2026-04-24,https://github.com/trailofbits/publications/tree/master/reviews,Gensyn Delphi DPM,,unmatched,gensyn,https://www.coingecko.com/en/coins/gensyn,cg-exact
+Trail of Bits,libVLC,2026-04-24,https://github.com/trailofbits/publications/tree/master/reviews,libVLC,,unmatched,,,unknown
+Trail of Bits,Franklin Templeton BenjiSwap,2026-04-30,https://github.com/trailofbits/publications/tree/master/reviews,Franklin Templeton BenjiSwap,,unmatched,franklin,https://www.coingecko.com/en/coins/franklin,cg-exact
+Trail of Bits,Kiln Lagoon,2026-05-11,https://github.com/trailofbits/publications/tree/master/reviews,Kiln Lagoon,,unmatched,,,unknown
+Trail of Bits,Obsidian Sync,2026-05-13,https://github.com/trailofbits/publications/tree/master/reviews,Obsidian Sync,,unmatched,obsidian-2,https://www.coingecko.com/en/coins/obsidian-2,cg-exact
+TrustSec,HoneyJar: SF Contracts,2025-12-01,https://trustsec.xyz/audits,HoneyJar,,unmatched,,,unknown
+TrustSec,Goon,2026-01-01,https://trustsec.xyz/audits,Goon,,unmatched,goon,https://www.coingecko.com/en/coins/goon,cg-ambig
+TrustSec,Hydrogen Labs: RubiconSEI,2026-01-01,https://trustsec.xyz/audits,Hydrogen Labs,,unmatched,,https://dexscreener.com/solana/3wxhFgvVYGStoQj3XvMArNQF66WamWcVy4EgwBJfK1bM,dexscreener
+TrustSec,Reserve Protocol 4.2.0,2026-01-01,https://trustsec.xyz/audits,Reserve Protocol 4.2.0,,unmatched,reserve-3,https://www.coingecko.com/en/coins/reserve-3,cg-ambig
+TrustSec,Rysk: Premium,2026-01-01,https://trustsec.xyz/audits,Rysk,,unmatched,,https://dexscreener.com/cronos/0x17aE6fD27C01382E6222419D0Af1FcDb2063e54D,dexscreener
+TrustSec,Rysk: V12 Gas Changes,2026-02-01,https://trustsec.xyz/audits,Rysk,,unmatched,,https://dexscreener.com/cronos/0x17aE6fD27C01382E6222419D0Af1FcDb2063e54D,dexscreener
+TrustSec,OlympusDAO: Incentive Distribution,2026-04-01,https://trustsec.xyz/audits,OlympusDAO,,unmatched,olympus,https://www.coingecko.com/en/coins/olympus,defillama
+TrustSec,The Graph PR #1301,2026-04-01,https://trustsec.xyz/audits,The Graph PR #1301,,unmatched,thena,https://www.coingecko.com/en/coins/thena,cg-ambig
+TrustSec,Venice.ai: Staking Upgrade,2026-04-01,https://trustsec.xyz/audits,Venice.ai,,unmatched,,,unknown
+TrustSec,Morpho,2026-05-01,https://trustsec.xyz/audits,Morpho,2024-01-14,alias,morpho,https://www.coingecko.com/en/coins/morpho,cg-ambig
+TrustSec,Rysk: Lean Gamma,2026-05-01,https://trustsec.xyz/audits,Rysk,,unmatched,,https://dexscreener.com/cronos/0x17aE6fD27C01382E6222419D0Af1FcDb2063e54D,dexscreener

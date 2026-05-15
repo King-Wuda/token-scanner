@@ -1,0 +1,43 @@
+firm,protocol,date,url,stem,launch_date,match_source
+Cantina,Coinbase: Base Bridge,2025-08-01,https://cantina.xyz/portfolio/d43a42ea-1ee1-4bf4-bf23-14936a9679d1,Coinbase,n/a,excluded
+Cantina,OpenVM,2025-08-01,https://cantina.xyz/portfolio/3bb48939-f1ed-4df5-b1de-21826857735d,OpenVM,n/a,excluded
+Cantina,Coinbase: Base Bridge,2025-09-01,https://cantina.xyz/portfolio/b819a704-a6e2-486f-bf50-58af8db925f9,Coinbase,n/a,excluded
+Cantina,Coinbase: Base Bridge Add On,2025-09-01,https://cantina.xyz/portfolio/7f3a93c7-b2fe-4027-9f50-8d26c419806c,Coinbase,n/a,excluded
+Cantina,Coinbase: Base Bridge,2025-10-01,https://cantina.xyz/portfolio/7b1fb180-43c3-42d1-a2ac-49a0464db601,Coinbase,n/a,excluded
+Cantina,Coinbase: Verified Pools v2,2025-10-01,https://cantina.xyz/portfolio/d3950206-883f-4308-86b7-c835afd37556,Coinbase,n/a,excluded
+Cantina,kpk: Onchain Investment Vehicles,2025-10-01,https://cantina.xyz/portfolio/919fdd59-50d9-485c-a3f7-0f1de2a72d78,kpk,n/a,excluded
+Cantina,Coinbase: SignatureDiscountValidator,2025-11-01,https://cantina.xyz/portfolio/edcf9c30-9fc3-443a-843d-0b87cba7a247,Coinbase,n/a,excluded
+Cantina,Coinbase: Custom Stablecoin,2026-03-01,https://cantina.xyz/portfolio/3740f08f-95b1-4f57-828a-e778a4fdaa62,Coinbase,n/a,excluded
+Cantina,Coinbase: Multiproof,2026-03-01,https://cantina.xyz/portfolio/25ba64ea-d6f3-411e-8338-419ffc385ba6,Coinbase,n/a,excluded
+Cantina,Coinbase: Nitro Enclave TEE,2026-03-01,https://cantina.xyz/portfolio/423a9f33-b710-4445-a125-950b0a7771d7,Coinbase,n/a,excluded
+Cantina,Coinbase: Spend Router 2,2026-03-01,https://cantina.xyz/portfolio/9b1add4a-e060-445d-a37f-9b32bf8e8334,Coinbase,n/a,excluded
+Cantina,Coinbase: Spend Router PR 79,2026-03-01,https://cantina.xyz/portfolio/457c832e-0a49-42f3-9e8e-915baeebd4e8,Coinbase,n/a,excluded
+Cantina,Coinbase: SpendRouter,2026-03-01,https://cantina.xyz/portfolio/398f6176-ba76-4919-8162-05560d5e172c,Coinbase,n/a,excluded
+Cantina,Drips: RepoDriver,2026-03-01,https://cantina.xyz/portfolio/d38e268e-39b2-419a-8079-e12ece7a04e2,Drips,n/a,excluded
+Cantina,Coinbase: AggregateVerifier,2026-04-01,https://cantina.xyz/portfolio/b72c7078-f6da-4074-a3bd-4f938f469fb7,Coinbase,n/a,excluded
+Cantina,Coinbase: Morpho wETH Loan Policy,2026-04-01,https://cantina.xyz/portfolio/9a281c4a-ea4d-4343-93d8-52bde3cdc38e,Coinbase,n/a,excluded
+Cantina,Coinbase: MorphoWETHLoanPolicy Review 2,2026-04-01,https://cantina.xyz/portfolio/bc400f0d-bcbf-4cb5-93f3-b7974bbaf4a9,Coinbase,n/a,excluded
+Cantina,Coinbase: NitroEnclaveVerifier,2026-04-01,https://cantina.xyz/portfolio/a4f952cf-1c5b-4e3c-8153-c3adff899613,Coinbase,n/a,excluded
+Cantina,Coinbase: x402 Batch Settlement,2026-04-01,https://cantina.xyz/portfolio/5035772b-2800-4f00-bb62-e7994419f8dd,Coinbase,n/a,excluded
+Cantina,Kiln: 210 Integration Audit,2026-04-01,https://cantina.xyz/portfolio/1b0c59c7-2932-428b-8eb4-9f8707f964ba,Kiln,n/a,excluded
+OpenZeppelin,EVM Emulator,2025-05-15,https://www.openzeppelin.com/news/evm-emulator-and-semi-abstracted-nonces-update-audit,EVM Emulator,n/a,excluded
+OpenZeppelin,SSO Account OIDC Recovery,2025-05-15,https://www.openzeppelin.com/news/sso-account-oidc-recovery-solidity-audit,SSO Account OIDC Recovery,n/a,excluded
+OpenZeppelin,SSO Account Recovery Circuits,2025-05-15,https://www.openzeppelin.com/news/sso-account-recovery-circuits-audit,SSO Account Recovery Circuits,n/a,excluded
+OpenZeppelin,OIF Contracts Diff,2025-12-11,https://www.openzeppelin.com/news/oif-contracts-diff-audit,OIF Contracts Diff,n/a,excluded
+OpenZeppelin,Helios System Update,2025-12-12,https://www.openzeppelin.com/news/helios-system-update-audit,Helios System Update,n/a,excluded
+OpenZeppelin,Sponsored Periphery,2025-12-17,https://www.openzeppelin.com/news/sponsored-periphery-audit,Sponsored Periphery,n/a,excluded
+OpenZeppelin,OIF Broadcaster,2025-12-18,https://www.openzeppelin.com/news/oif-broadcaster-audit,OIF Broadcaster,n/a,excluded
+OpenZeppelin,TokenOps Zama Confidential Airdrop,2026-01-06,https://www.openzeppelin.com/news/tokenops-zama-confidential-airdrop-audit,TokenOps Zama Confidential Airdrop,n/a,excluded
+OpenZeppelin,ClaimVault Security,2026-01-15,https://www.openzeppelin.com/news/claimvault-security-audit-1,ClaimVault Security,n/a,excluded
+OpenZeppelin,Linea Yield Manager,2026-02-18,https://www.openzeppelin.com/news/linea-yield-manager-audit,Linea Yield Manager,n/a,excluded
+OpenZeppelin,Cubewire,2026-03-02,https://www.openzeppelin.com/news/cubewire-audit,Cubewire,n/a,excluded
+OpenZeppelin,EVM SVM Sponsored Mint Burn,2026-03-02,https://www.openzeppelin.com/news/evm-svm-sponsored-mint-burn-audit,EVM SVM Sponsored Mint Burn,n/a,excluded
+OpenZeppelin,Broadcaster Provers,2026-03-16,https://www.openzeppelin.com/news/broadcaster-provers-audit,Broadcaster Provers,n/a,excluded
+OpenZeppelin,Broadcaster Pushers,2026-03-16,https://www.openzeppelin.com/news/broadcaster-pushers-audit,Broadcaster Pushers,n/a,excluded
+OpenZeppelin,Miden Multisig Cryptography,2026-03-19,https://www.openzeppelin.com/news/miden-multisig-cryptography-audit,Miden Multisig Cryptography,n/a,excluded
+OpenZeppelin,Private State Manager PSM Pentest,2026-03-19,https://www.openzeppelin.com/news/private-state-manager-psm-pentest-assessment,Private State Manager PSM Pentest,n/a,excluded
+OpenZeppelin,OpenZeppelin Confidential Contracts,2026-03-30,https://www.openzeppelin.com/news/openzeppelin-confidential-contracts-batcherconfidential-and-diff-audit,OpenZeppelin Confidential Contracts,n/a,excluded
+OpenZeppelin,Deposit Flow,2026-04-02,https://www.openzeppelin.com/news/deposit-flow-audit,Deposit Flow,n/a,excluded
+OpenZeppelin,Wenia Tokenization,2026-04-08,https://www.openzeppelin.com/news/wenia-tokenizationw-smart-contract-security-audit,Wenia Tokenization,n/a,excluded
+OpenZeppelin,efixDI Token,2026-04-08,https://www.openzeppelin.com/news/efixdi-token-audit,efixDI Token,n/a,excluded
+Trail of Bits,X - XChat,2025-12-29,https://github.com/trailofbits/publications/tree/master/reviews,X,n/a,excluded

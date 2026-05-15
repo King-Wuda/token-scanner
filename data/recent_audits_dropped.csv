@@ -1,0 +1,80 @@
+firm,protocol,date,url,stem,launch_date,match_source
+Cantina,Morphex,2025-07-01,https://cantina.xyz/portfolio/62fb0ee7-97a8-4c78-b1c6-b12cae87183a,Morphex,2023-03-13,prefix
+Cantina,Rocketpool,2025-07-01,https://cantina.xyz/portfolio/21952827-b68a-463f-b647-07190685ade7,Rocketpool,2021-11-24,alias
+Cantina,Clearpool,2025-08-01,https://cantina.xyz/portfolio/ce74b6e1-a1b9-4f6d-9cad-5eef32f6996d,Clearpool,2022-04-11,prefix
+Cantina,Sablier: Token Distribution,2025-08-01,https://cantina.xyz/portfolio/69ffb82b-18cd-43f8-bcc2-8d907f3ad1e6,Sablier,pre-2022,alias
+Cantina,Sablier Labs: Staking,2025-09-01,https://cantina.xyz/portfolio/51abffbd-9827-45e6-93b9-e9179d2e3477,Sablier Labs,pre-2022,alias
+Cantina,Seamless,2025-09-01,https://cantina.xyz/portfolio/6291d7fa-62ac-4e18-9c2d-1403bfdd3c6c,Seamless,2023-09-08,prefix
+Cantina,Sky: LZ EVM Token Bridge,2025-09-01,https://cantina.xyz/portfolio/36b85725-583c-4696-ae0d-6a8dded09757,Sky,pre-2022,alias
+Cantina,Sky: LZ Governance EVM,2025-09-01,https://cantina.xyz/portfolio/1b56236e-82c4-494d-af93-750e7d949c04,Sky,pre-2022,alias
+Cantina,Sky: LZ Governance Relay,2025-09-01,https://cantina.xyz/portfolio/e95407bc-52ce-4af7-a837-60c82d37018a,Sky,pre-2022,alias
+Cantina,Sky: LZ Solana Governance,2025-09-01,https://cantina.xyz/portfolio/3119cb7e-ad8b-4448-b2fa-adba0a8b3812,Sky,pre-2022,alias
+Cantina,Sky: LZ Solana Token Bridge,2025-09-01,https://cantina.xyz/portfolio/cd4179dd-3a0e-499d-b1e9-aa63ee5dd3f0,Sky,pre-2022,alias
+Cantina,Velodrome,2025-09-01,https://cantina.xyz/portfolio/d5c08864-fdb8-4851-a924-41e43ee37090,Velodrome,2022-06-02,alias
+Cantina,Sky: Keel ALM Controller v1.0.1,2025-10-01,https://cantina.xyz/portfolio/036f8cbb-4e78-45c9-b028-6d3bdb6f3578,Sky,pre-2022,alias
+Cantina,Sky: Migration NTT Manager EVM,2025-10-01,https://cantina.xyz/portfolio/281a79ea-0a83-4cdf-93db-83e0de4d7689,Sky,pre-2022,alias
+Cantina,Sky: Migration NTT Manager Solana,2025-10-01,https://cantina.xyz/portfolio/e976f54a-e1f1-4494-8907-6d5a4cdbb516,Sky,pre-2022,alias
+Cantina,Sky: Solana Cross-chain Payloads,2025-10-01,https://cantina.xyz/portfolio/2144fc02-ed9e-44fc-a11f-9700b117d90a,Sky,pre-2022,alias
+Cantina,Sky: Spark ALM Controller v1.8,2025-10-01,https://cantina.xyz/portfolio/f5d91713-c9bd-4ed3-966e-f933d4c2f70d,Sky,pre-2022,alias
+Cantina,Sky: Star Guard,2025-10-01,https://cantina.xyz/portfolio/af6da668-1831-43da-8bcd-0ae987238e12,Sky,pre-2022,alias
+Cantina,Optimism: Custom Gas Token,2025-11-01,https://cantina.xyz/portfolio/1911c2b1-daa5-4058-9309-33dace975d16,Optimism,pre-2022,alias
+Cantina,Sky: Endgame Toolkit,2025-11-01,https://cantina.xyz/portfolio/5c4e6fc9-91db-41dc-860e-101d093bce47,Sky,pre-2022,alias
+Cantina,Sky: Keel Solana ALM Controller,2025-11-01,https://cantina.xyz/portfolio/52a8cdec-6adc-4f93-a4b0-3c2b47370557,Sky,pre-2022,alias
+Cantina,Sky: Solana Bridge Migration,2025-11-01,https://cantina.xyz/portfolio/7e9cf72b-0b80-4a65-9db9-f1f06634bd81,Sky,pre-2022,alias
+Cantina,Sky: dss-exec-lib,2025-11-01,https://cantina.xyz/portfolio/c0aae84c-079b-452f-90fa-2e35168289ad,Sky,pre-2022,alias
+Cantina,Uniswap: Protocol Fees,2025-11-01,https://cantina.xyz/portfolio/9dff2f40-db43-472d-8a2d-cfa14139cc7c,Uniswap,2022-10-19,prefix
+Cantina,Sky: Crosschain Gov Solana Spell,2026-01-01,https://cantina.xyz/portfolio/92b48145-8bcf-4a6a-876d-7db51234610d,Sky,pre-2022,alias
+Cantina,Sky: Keel Proxy LZ Gov,2026-01-01,https://cantina.xyz/portfolio/565a9023-6469-41a7-b96a-d8d8018b32ab,Sky,pre-2022,alias
+Cantina,Sky: SVM ALM Controller,2026-01-01,https://cantina.xyz/portfolio/5176df4a-30c3-4f98-91f2-0dcb673ff2d1,Sky,pre-2022,alias
+Cantina,Sablier: EVM Monorepo,2026-02-01,https://cantina.xyz/portfolio/011a5ebb-fb97-4c58-9b20-0dda86d870b5,Sablier,pre-2022,alias
+Cantina,Sanctum: Sols,2026-02-01,https://cantina.xyz/portfolio/b135b64e-daef-4d3d-910e-098a749a92de,Sanctum,2023-08-15,prefix
+Cantina,Sky: CapAutomator,2026-02-01,https://cantina.xyz/portfolio/999bf500-4076-49a0-8b8d-2ef02b0abe9c,Sky,pre-2022,alias
+Cantina,Sky: Spark ALM Controller,2026-02-01,https://cantina.xyz/portfolio/9a0dd836-1a9d-4e1b-98af-9d6238185e02,Sky,pre-2022,alias
+Cantina,Sky: Sparklend Advanced,2026-02-01,https://cantina.xyz/portfolio/1d47fd12-7dad-48c9-8230-2dada451f9c6,Sky,pre-2022,alias
+Cantina,Lido: Bytecode Verification,2026-03-01,https://cantina.xyz/portfolio/f70afe9b-006a-491c-9832-b7874dbf78b3,Lido,pre-2022,alias
+Cantina,Sky: Capped Oracle Feed,2026-03-01,https://cantina.xyz/portfolio/8af2aaa8-981c-4fbe-9044-40d3f1b6f62c,Sky,pre-2022,alias
+Cantina,Sky: Diamond PAU v1.11.0,2026-03-01,https://cantina.xyz/portfolio/15cf9a53-3671-4b68-88ee-13570a5ebd03,Sky,pre-2022,alias
+Cantina,Sky: Laniakea NFAT,2026-03-01,https://cantina.xyz/portfolio/ef882489-c9e4-4d12-ab67-1d8d19d6f7f4,Sky,pre-2022,alias
+Cantina,Sky: Spark Saving Intents,2026-03-01,https://cantina.xyz/portfolio/bb64c224-5874-4bd5-8f42-7dec572c2709,Sky,pre-2022,alias
+Cantina,Sky: stUSDS Standby Spells,2026-03-01,https://cantina.xyz/portfolio/5d6315f4-db70-4bed-afca-dec7bc65cd8f,Sky,pre-2022,alias
+Cantina,Balancer: ReCLAMM,2026-04-01,https://cantina.xyz/portfolio/d8120717-79ae-47f4-9959-48c1415b18ef,Balancer,pre-2022,alias
+Cantina,Sky: Avalanche SkyLink Bridge,2026-04-01,https://cantina.xyz/portfolio/8deb51bb-909d-4419-a289-10c105e0269e,Sky,pre-2022,alias
+Cantina,Sky: Grove Basin,2026-04-01,https://cantina.xyz/portfolio/71794706-b078-4579-8f50-a9bd25d732d3,Sky,pre-2022,alias
+Cantina,Sky: Grove User Actions,2026-04-01,https://cantina.xyz/portfolio/c71ddacf-a13a-45c1-ad5e-8ceb8d18f607,Sky,pre-2022,alias
+Cantina,Sky: LZ Gov Bridge SSR Oracle,2026-04-01,https://cantina.xyz/portfolio/df8dbba0-90b8-4592-857d-a135e3099153,Sky,pre-2022,alias
+Cantina,Sky: StUsdsMom,2026-04-01,https://cantina.xyz/portfolio/0d556926-e225-4326-a504-be6e4029a097,Sky,pre-2022,alias
+Code4rena,chainlink,2025-06-01,https://github.com/code-423n4/2025-06-chainlink,chainlink,2023-12-11,prefix
+Code4rena,lido-finance,2025-07-01,https://github.com/code-423n4/2025-07-lido-finance,lido,pre-2022,alias
+Code4rena,layerzero,2025-09-01,https://github.com/code-423n4/2025-09-layerzero,layerzero,pre-2022,alias
+Code4rena,layerzero,2025-10-01,https://github.com/code-423n4/2025-10-layerzero,layerzero,pre-2022,alias
+Code4rena,ekubo,2025-11-01,https://github.com/code-423n4/2025-11-ekubo,ekubo,2023-09-08,alias
+Code4rena,merkl,2025-11-01,https://github.com/code-423n4/2025-11-merkl,merkl,2023-05-15,alias
+Code4rena,jupiter-lend,2026-02-01,https://github.com/code-423n4/2026-02-jupiter-lend,jupiter,2022-06-10,prefix
+Code4rena,chainlink,2026-03-01,https://github.com/code-423n4/2026-03-chainlink,chainlink,2023-12-11,prefix
+Code4rena,layerzero,2026-04-01,https://github.com/code-423n4/2026-04-layerzero,layerzero,pre-2022,alias
+Halborn (partial),OpenEden: Gov Token,2025-08-01,https://www.halborn.com/audits/openeden/gov-token-eddd5d,OpenEden,2023-06-01,prefix
+Halborn (partial),FortunaFi: Rebalance Contract,2025-08-06,https://www.halborn.com/audits/fortunafi/rebalance-contract-55a7f5,FortunaFi,2023-12-05,alias
+Halborn (partial),Moonwell: Smart Contracts,2025-08-19,https://www.halborn.com/audits/moonwell/transfer-and-earn-d30370,Moonwell,2022-02-12,prefix
+Halborn (partial),Moonwell: Smart Contracts,2025-12-11,https://www.halborn.com/audits/moonwell/mamo-contracts-7c51a6,Moonwell,2022-02-12,prefix
+Pashov (team),GainsNetwork,2025-05-26,https://github.com/pashov/audits/blob/master/team/md/GainsNetwork-security-review_2025-05-26.md,GainsNetwork,2021-12-13,alias
+Pashov (team),Reserve,2025-06-02,https://github.com/pashov/audits/blob/master/team/md/Reserve-security-review_2025-06-02.md,Reserve,pre-2022,alias
+Pashov (team),StakeDAO,2025-07-21,https://github.com/pashov/audits/blob/master/team/md/StakeDAO-security-review_2025-07-21.md,StakeDAO,pre-2022,alias
+Pashov (team),Saffron,2025-07-31,https://github.com/pashov/audits/blob/master/team/md/Saffron-security-review_2025-07-31.md,Saffron,2021-11-20,prefix
+Pashov (team),Tangent,2025-10-30,https://github.com/pashov/audits/blob/master/team/md/Tangent-security-review_2025-10-30.md,Tangent,2022-06-18,exact
+Pashov (team),Aave,2025-11-29,https://github.com/pashov/audits/blob/master/team/md/Aave-security-review_2025-11-29.md,Aave,pre-2022,alias
+Pashov (team),Tangent,2025-12-08,https://github.com/pashov/audits/blob/master/team/md/Tangent-security-review_2025-12-08.md,Tangent,2022-06-18,exact
+Pashov (team),Reserve,2026-02-27,https://github.com/pashov/audits/blob/master/team/md/Reserve-security-review_2026-02-27.md,Reserve,pre-2022,alias
+Pashov (team),Saffron,2026-03-06,https://github.com/pashov/audits/blob/master/team/md/Saffron-security-review_2026-03-06.md,Saffron,2021-11-20,prefix
+PeckShield,DaoSwap,2026-03-13,https://github.com/peckshield/publications/tree/master/audit_reports,DaoSwap,2022-10-07,exact
+Sherlock,MetaLend,2025-05-30,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2025.05.30%20-%20Final%20-%20MetaLend%20Collaborative%20Audit%20Report.pdf,MetaLend,2023-10-16,exact
+Sherlock,MetaLend,2025-07-04,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2025.07.04%20-%20Final%20-%20MetaLend%20Collaborative%20Audit%20Report.pdf,MetaLend,2023-10-16,exact
+Sherlock,Aave Labs,2026-02-05,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2026.02.05%20-%20Final%20-%20Aave%20Labs%20Collaborative%20Audit%20Report%201770295450.pdf,Aave Labs,pre-2022,alias
+Sherlock,Notional,2026-03-06,https://github.com/sherlock-protocol/sherlock-reports/blob/main/audits/2026.03.06%20-%20Final%20-%20Notional%20Collaborative%20Audit%20Report%201772819509.pdf,Notional,2023-11-14,prefix
+Spearbit,Optimism,2025-07-01,https://github.com/spearbit/portfolio/blob/master/pdfs/Optimism-Spearbit-Security-Review-July-2025.pdf,Optimism,pre-2022,alias
+Spearbit,Pendle,2025-08-01,https://github.com/spearbit/portfolio/blob/master/pdfs/Pendle-Spearbit-Security-Review-August-2025.pdf,Pendle,pre-2022,alias
+Trail of Bits,AAVE v3,2025-07-16,https://github.com/trailofbits/publications/tree/master/reviews,AAVE v3,2022-04-01,exact
+Trail of Bits,Orbit,2026-01-07,https://github.com/trailofbits/publications/tree/master/reviews,Orbit,2022-09-20,exact
+TrustSec,The Graph: IssuanceAllocator,2025-12-01,https://trustsec.xyz/audits,The Graph,pre-2022,alias
+TrustSec,Reserve Protocol: ImmutableTokenJar,2026-01-01,https://trustsec.xyz/audits,Reserve Protocol,pre-2022,alias
+TrustSec,The Graph: Indexer v2 Horizon,2026-03-01,https://trustsec.xyz/audits,The Graph,pre-2022,alias
+TrustSec,StakeDAO: VLSDT,2026-04-01,https://trustsec.xyz/audits,StakeDAO,pre-2022,alias
